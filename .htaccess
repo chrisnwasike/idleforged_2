@@ -1,0 +1,21 @@
+Options -Indexes
+ServerSignature Off
+
+# Security headers
+<IfModule mod_headers.c>
+  Header set X-Frame-Options "SAMEORIGIN"
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# Protect sensitive directories
+#<DirectoryMatch "(storage|handlers|includes)">
+#  Order deny,allow
+#  Deny from all
+#</DirectoryMatch>
+
+# Allow handlers to run via PHP (exception for direct form POSTs)
+<Files "*.php">
+  Order allow,deny
+  Allow from all
+</Files>

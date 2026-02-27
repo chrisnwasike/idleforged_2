@@ -1,0 +1,13 @@
+Options -Indexes
+ServerSignature Off
+
+<IfModule mod_headers.c>
+  Header set X-Frame-Options "SAMEORIGIN"
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+#<DirectoryMatch "^.*(storage|config)$">
+#  Order deny,allow
+#  Deny from all
+#</DirectoryMatch>

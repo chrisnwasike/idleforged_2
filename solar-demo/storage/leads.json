@@ -1,0 +1,23 @@
+[
+    {
+        "ts": "2026-02-25T20:42:29+01:00",
+        "ip": "::1",
+        "ua": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/145.0.0.0 Safari\/537.36",
+        "name": "Christian Nwasike",
+        "phone": "+2347067526519",
+        "location": "Festac",
+        "cust_type": "Tenant",
+        "power_setup": "Existing inverter + battery (no solar)",
+        "to_power": [
+            "Lights",
+            "TV",
+            "Freezer",
+            "Desktop \/ laptop computers"
+        ],
+        "ac_count": "",
+        "budget": "₦500,000 – ₦1,000,000",
+        "timeline": "This month",
+        "survey_date": "2026-03-05",
+        "notes": ""
+    }
+]
