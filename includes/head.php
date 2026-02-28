@@ -7,6 +7,7 @@ $page_desc = isset($page_desc) ? $page_desc : 'IdleForged helps local service bu
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/x-icon" href="<?= BASE_URL ?>/assets/img/favicon.png">
 <meta name="description" content="<?= htmlspecialchars($page_desc) ?>">
 <meta property="og:title" content="<?= htmlspecialchars($page_title) ?>">
 <meta property="og:description" content="<?= htmlspecialchars($page_desc) ?>">

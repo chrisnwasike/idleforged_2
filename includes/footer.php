@@ -3,8 +3,7 @@
     <div class="row gy-4">
       <div class="col-lg-4">
         <a class="footer-brand" href="<?= BASE_URL ?>/">
-          <span class="brand-mark">IF</span>
-          <span class="brand-name">IdleForged</span>
+          <img src="assets/img/logo_mark_light.png" alt="" style="height: 35px;">
         </a>
         <p class="footer-tagline mt-3">We build conversion-focused landing pages for local service businesses, designed to turn searches into WhatsApp estimate requests.</p>
         <a href="<?= whatsapp_link() ?>" class="btn btn-wa btn-sm mt-2" target="_blank" rel="noopener">

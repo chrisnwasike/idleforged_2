@@ -12,12 +12,12 @@
 define('BIZ_NAME',          'DeepWell Drillers');
 define('BIZ_TAGLINE',       'Borehole drilling with proper site survey, full casing, and written scope. Serving Lagos since 2011.');
 define('BIZ_EMAIL',         'info@deepwelldrillers.ng');
-define('BIZ_PHONE',         '+234 803 456 7890');
-define('BIZ_PHONE_DISPLAY', '0803 456 7890');
+define('BIZ_PHONE',         '+234 901 800 4458');
+define('BIZ_PHONE_DISPLAY', '0901 800 4458');
 
 // ── WhatsApp ──────────────────────────────────────────────
 // Digits only, international format, no + or spaces
-define('WA_NUMBER', '2348034567890');
+define('WA_NUMBER', '2349018004458');
 
 // Template variables: {name} {phone} {location} {prop_type}
 // {purpose} {water_status} {access} {timeline} {survey_date} {notes}
@@ -313,7 +313,7 @@ $CHECKLIST_SECTIONS = [
 define('LEAD_STORAGE_PATH', __DIR__ . '/../storage/leads.json');
 
 // ── Demo mode ─────────────────────────────────────────────
-define('ADMIN_DEMO_MODE',  true);
+define('ADMIN_DEMO_MODE',  false);
 define('DEMO_BANNER_TEXT',
     'Demo Template — Your branding replaces this within 48 hours. ' .
     '<a href="https://wa.me/2348000000000?text=Hi+IdeaForge+%E2%80%94+I+want+the+borehole+template" ' .

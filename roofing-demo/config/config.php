@@ -14,11 +14,11 @@ define('BIZ_TAGLINE',       'Reliable roofing. Clear pricing. Work that holds.')
 define('BIZ_EMAIL',         'hello@proroof.ng');
 define('BIZ_PHONE',         '+234 901 800 4458');
 define('BIZ_PHONE_DISPLAY', '0901 800 4458');
-define('BIZ_PHONE_ACTUAL',  '+2349018004458');
+define('BIZ_PHONE_ACTUAL',  '2349018004458');
 
 // ── WhatsApp ─────────────────────────────────────────────────
 // Digits only, international format, no + or spaces
-define('WA_NUMBER', '+2349018004458');
+define('WA_NUMBER', '2349018004458');
 
 // Message template - variables: {name} {phone} {location} {job_type} {roof_type} {urgency} {notes}
 define('WA_PREFILL_TEMPLATE',
@@ -166,7 +166,7 @@ define('ENABLE_SCROLL_REVEAL', true);
 define('LEAD_STORAGE_PATH', __DIR__ . '/../storage/leads.json');
 
 // ── Demo mode ────────────────────────────────────────────────
-define('ADMIN_DEMO_MODE',  true);
+define('ADMIN_DEMO_MODE',  false);
 define('DEMO_BANNER_TEXT',
   'Demo Template - Your branding replaces this in 48 hours. ' .
   '<a href="https://wa.me/'.BIZ_PHONE_ACTUAL.'?text=Hi+IdleForged+%E2%80%94+I+want+the+roofing+template" ' .

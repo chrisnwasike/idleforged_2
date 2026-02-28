@@ -65,7 +65,7 @@ $success = isset($_GET['submitted']) && $_GET['submitted'] === '1';
               </div>
               <div class="col-12">
                 <label for="contact-wa" class="form-label">WhatsApp number <span class="text-danger" aria-label="required">*</span></label>
-                <input type="tel" class="form-control" id="contact-wa" name="whatsapp_number" placeholder="+234 800 000 0000" required autocomplete="tel">
+                <input type="tel" class="form-control" id="contact-wa" name="whatsapp_number" placeholder="+234 901 800 4458" required autocomplete="tel">
               </div>
               <div class="col-12">
                 <label for="contact-adspend" class="form-label">Monthly ad spend (optional)</label>

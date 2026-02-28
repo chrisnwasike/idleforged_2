@@ -13,6 +13,25 @@ if (trim($honeypot) !== '') {
     exit;
 }
 
+// Rate limit: 5 requests per 5 minutes per IP
+$ip      = $_SERVER['REMOTE_ADDR'] ?? '0.0.0.0';
+$rl_file = sys_get_temp_dir() . '/contact_rl_' . md5($ip) . '.json';
+$now     = time();
+$window  = 300;
+$max_req = 5;
+$rl      = ['count' => 0, 'since' => $now];
+
+if (file_exists($rl_file)) {
+    $raw = json_decode(file_get_contents($rl_file), true);
+    if ($raw && ($now - $raw['since']) < $window) $rl = $raw;
+}
+if ($rl['count'] >= $max_req) {
+    http_response_code(429);
+    exit('Too many requests. Please wait a few minutes before submitting again.');
+}
+$rl['count']++;
+file_put_contents($rl_file, json_encode($rl), LOCK_EX);
+
 function sanitize(string $val): string {
     return htmlspecialchars(trim(strip_tags($val)), ENT_QUOTES, 'UTF-8');
 }

@@ -12,12 +12,12 @@
 define('BIZ_NAME',          'SunPower Energy');
 define('BIZ_TAGLINE',       'Reliable solar systems for homes and businesses. Properly sized. Properly installed.');
 define('BIZ_EMAIL',         'hello@sunpowerenergy.ng');
-define('BIZ_PHONE',         '+234 802 345 6789');
-define('BIZ_PHONE_DISPLAY', '0802 345 6789');
+define('BIZ_PHONE',         '+234 901 800 4458');
+define('BIZ_PHONE_DISPLAY', '0901 800 4458');
 
 // ── WhatsApp ─────────────────────────────────────────────────
 // Digits only. International format. No + or spaces.
-define('WA_NUMBER', '2348023456789');
+define('WA_NUMBER', '2349018004458');
 
 // Template variables: {name} {phone} {location} {cust_type}
 // {power_setup} {timeline} {budget} {survey_date} {notes}
@@ -270,7 +270,7 @@ $CHECKLIST_SECTIONS = [
 define('LEAD_STORAGE_PATH', __DIR__ . '/../storage/leads.json');
 
 // ── Demo mode ────────────────────────────────────────────────
-define('ADMIN_DEMO_MODE',  true);
+define('ADMIN_DEMO_MODE',  false);
 define('DEMO_BANNER_TEXT',
     'Demo Template — Your branding replaces this within 48 hours. ' .
     '<a href="https://wa.me/2348000000000?text=Hi+IdleForged+%E2%80%94+I+want+the+solar+template" ' .

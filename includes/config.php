@@ -5,7 +5,7 @@ define('SITE_EMAIL', 'hello@idleforged.com');
 define('SITE_PHONE', '+234 901 800 4458');
 define('WHATSAPP_NUMBER', '2349018004458');
 define('WHATSAPP_MESSAGE', 'Hi Chris, I saw your demo. I run a [business type] in [city]. I want more WhatsApp estimate requests. Can we talk?');
-define('BASE_URL', 'http://localhost/idleforged_2');
+define('BASE_URL', 'https://idleforged.com');
 define('STORAGE_PATH', __DIR__ . '/../storage/');
 
 function whatsapp_link($msg = null) {

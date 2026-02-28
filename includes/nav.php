@@ -8,8 +8,7 @@ function nav_active($file) {
 <nav class="navbar navbar-expand-lg navbar-light site-nav" id="mainNav" aria-label="Main navigation">
   <div class="container">
     <a class="navbar-brand" href="<?= BASE_URL ?>/">
-      <span class="brand-mark">IF</span>
-      <span class="brand-name">IdleForged</span>
+      <img src="assets/img/logo_mark.png" alt="" style="height: 35px;">
     </a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain"
       aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
