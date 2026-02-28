@@ -1,4 +1,4 @@
-# DeepWell Drillers — Borehole Demo Template
+# DeepWell Drillers. Borehole Demo Template
 
 ## Setup (2 minutes)
 
@@ -11,7 +11,7 @@ Edit **only** `config/config.php`. Every value is commented.
 
 Key values to update:
 - `BIZ_NAME`, `BIZ_TAGLINE`, `BIZ_PHONE`, `BIZ_EMAIL`
-- `WA_NUMBER` — digits only, country code included (e.g. `2348012345678`)
+- `WA_NUMBER`. digits only, country code included (e.g. `2348012345678`)
 - `PRIMARY_CITY`, `$SERVICE_AREAS`
 - `$SERVICES`, `$PROCESS_STEPS`, `$REVIEWS`, `$PROOF_POINTS`, `$TRUST_BULLETS`
 - `$SCOPE_INCLUDED`, `$SCOPE_EXCLUDED`, `$SCOPE_VARIABLES`, `$EQUIPMENT_LIST`

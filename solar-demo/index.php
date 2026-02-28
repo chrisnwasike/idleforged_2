@@ -9,7 +9,7 @@ function _call_icon(int $size = 16): string {
     return '<svg width="'.$size.'" height="'.$size.'" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>';
 }
 $base_path = '';
-$page_title = BIZ_NAME . ' — ' . BIZ_TAGLINE;
+$page_title = BIZ_NAME . '. ' . BIZ_TAGLINE;
 
 // No-JS form fallback
 $form_success = false; $form_wa_link = '';
@@ -82,7 +82,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['q_name'])) {
         </h1>
         <p class="section-intro mt-3">
           Every system starts with a proper load assessment.
-          We size to your actual usage — not a standard package that may leave you short.
+          We size to your actual usage. not a standard package that may leave you short.
         </p>
         <ul class="hero-bullets" aria-label="Key guarantees">
           <?php foreach ($TRUST_BULLETS as $b): ?>
@@ -148,7 +148,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['q_name'])) {
         <h2 id="pkg-heading">Find the right starting point</h2>
         <p class="section-intro mt-2">
           These are common configurations. Your actual quote depends on a load assessment.
-          Prices are ranges — exact cost is quoted after we understand your needs.
+          Prices are ranges. exact cost is quoted after we understand your needs.
         </p>
       </div>
     </div>
@@ -162,7 +162,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['q_name'])) {
           <div class="package-name"><?= s($pkg['name']) ?></div>
           <p class="package-best-for"><?= s($pkg['best_for']) ?></p>
           <div class="package-price"><?= s($pkg['price_range_text']) ?></div>
-          <p class="package-price-note">Range — final quote after load assessment</p>
+          <p class="package-price-note">Range. final quote after load assessment</p>
           <ul class="package-includes">
             <?php foreach ($pkg['includes'] as $inc): ?>
             <li>
@@ -176,7 +176,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['q_name'])) {
             <strong>Note:</strong> <?= s($pkg['excludes']) ?>
           </div>
           <?php endif; ?>
-          <a href="<?= wa_link('Hi SunPower — I\'m interested in the ' . $pkg['name'] . ' package. Can you help?') ?>"
+          <a href="<?= wa_link('Hi SunPower. I\'m interested in the ' . $pkg['name'] . ' package. Can you help?') ?>"
              class="btn <?= $pkg['recommended'] ? 'btn-amber' : 'btn-outline-green' ?> w-100"
              target="_blank" rel="noopener">
             <?= _wa_icon(14) ?> <?= s($pkg['cta_text']) ?>
@@ -231,7 +231,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['q_name'])) {
           </div>
           <h3><?= s($svc['title']) ?></h3>
           <p><?= s($svc['short_desc']) ?></p>
-          <a href="<?= wa_link('Hi SunPower — I need help with: ' . $svc['title']) ?>"
+          <a href="<?= wa_link('Hi SunPower. I need help with: ' . $svc['title']) ?>"
              class="service-link" target="_blank" rel="noopener">
             <?= s($svc['cta']) ?>
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
@@ -269,7 +269,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['q_name'])) {
         <span class="label-tag">How we work</span>
         <h2 id="proc-heading">What happens after you reach out</h2>
         <p class="section-intro mt-2">
-          No vague timelines. No surprise costs. Here's the exact sequence — from first contact to a running system.
+          No vague timelines. No surprise costs. Here's the exact sequence. from first contact to a running system.
         </p>
         <a href="<?= wa_link() ?>" class="btn btn-wa mt-3" target="_blank" rel="noopener">
           <?= _wa_icon(16) ?> Start with WhatsApp
@@ -281,7 +281,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['q_name'])) {
             [
                 'n' => '1',
                 'title' => 'Load assessment',
-                'body' => 'We visit your site (or collect details via WhatsApp for remote assessment). We catalogue every device you want the system to handle — wattages, hours of use, surge currents.',
+                'body' => 'We visit your site (or collect details via WhatsApp for remote assessment). We catalogue every device you want the system to handle. wattages, hours of use, surge currents.',
             ],
             [
                 'n' => '2',
@@ -401,7 +401,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['q_name'])) {
           <h2 id="form-heading">Get a written solar quote</h2>
           <p class="section-intro mx-auto mt-2">
             Tell us about your setup and what you need to power.
-            We'll get back with a proper sized estimate — no obligation.
+            We'll get back with a proper sized estimate. no obligation.
           </p>
         </div>
 
@@ -461,7 +461,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['q_name'])) {
               <div class="col-sm-6">
                 <label class="form-label" for="q_location">Your area <span style="color:#DC2626" aria-label="required">*</span></label>
                 <select class="form-select" id="q_location" name="q_location" required>
-                  <option value="">— Select area —</option>
+                  <option value="">— Select area.</option>
                   <?php foreach ($SERVICE_AREAS as $area): ?>
                   <option><?= s($area) ?></option>
                   <?php endforeach; ?>
@@ -474,7 +474,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['q_name'])) {
               <div class="col-sm-6">
                 <label class="form-label" for="q_cust_type">I am a <span style="color:#DC2626" aria-label="required">*</span></label>
                 <select class="form-select" id="q_cust_type" name="q_cust_type" required>
-                  <option value="">— Select —</option>
+                  <option value="">— Select.</option>
                   <option>Homeowner</option>
                   <option>Tenant</option>
                   <option>Shop owner</option>
@@ -490,13 +490,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['q_name'])) {
               <div class="col-12">
                 <label class="form-label" for="q_power_setup">Current power setup <span style="color:#DC2626" aria-label="required">*</span></label>
                 <select class="form-select" id="q_power_setup" name="q_power_setup" required>
-                  <option value="">— What do you currently use? —</option>
+                  <option value="">— What do you currently use?.</option>
                   <option>PHCN / grid only (no backup)</option>
                   <option>Generator only</option>
                   <option>PHCN + generator</option>
                   <option>Existing inverter + battery (no solar)</option>
                   <option>Existing solar system (needs upgrade or repair)</option>
-                  <option>New building — no power setup yet</option>
+                  <option>New building. no power setup yet</option>
                 </select>
                 <div class="form-error" id="q_power_setup_err" role="alert">Please select your current setup.</div>
               </div>
@@ -525,7 +525,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['q_name'])) {
               <div class="col-sm-6" id="acCountField" style="display:none;">
                 <label class="form-label" for="q_ac_count">How many AC units?</label>
                 <select class="form-select" id="q_ac_count" name="q_ac_count">
-                  <option value="">— Select —</option>
+                  <option value="">— Select.</option>
                   <option>1</option><option>2</option><option>3</option>
                   <option>4</option><option>5+</option>
                 </select>
@@ -535,7 +535,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['q_name'])) {
               <div class="col-sm-6">
                 <label class="form-label" for="q_budget">Budget range</label>
                 <select class="form-select" id="q_budget" name="q_budget">
-                  <option value="">— Select range (optional) —</option>
+                  <option value="">— Select range (optional).</option>
                   <option>Under ₦500,000</option>
                   <option>₦500,000 – ₦1,000,000</option>
                   <option>₦1,000,000 – ₦2,000,000</option>
@@ -549,11 +549,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['q_name'])) {
               <div class="col-sm-6">
                 <label class="form-label" for="q_timeline">When do you need this? <span style="color:#DC2626" aria-label="required">*</span></label>
                 <select class="form-select" id="q_timeline" name="q_timeline" required>
-                  <option value="">— Select timeline —</option>
+                  <option value="">— Select timeline.</option>
                   <option>As soon as possible</option>
                   <option>This week</option>
                   <option>This month</option>
-                  <option>Planning — not urgent yet</option>
+                  <option>Planning. not urgent yet</option>
                 </select>
                 <div class="form-error" id="q_timeline_err" role="alert">Please select a timeline.</div>
               </div>
@@ -647,7 +647,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['q_name'])) {
             ],
             [
                 'q' => 'Do you cover my area?',
-                'a' => 'We currently serve: ' . implode(', ', $SERVICE_AREAS) . '. If your area isn\'t listed, message us — we may be able to arrange a visit.',
+                'a' => 'We currently serve: ' . implode(', ', $SERVICE_AREAS) . '. If your area isn\'t listed, message us. we may be able to arrange a visit.',
             ],
             [
                 'q' => 'What happens if something goes wrong after installation?',

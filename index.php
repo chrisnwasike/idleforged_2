@@ -1,7 +1,7 @@
 <?php
 require_once __DIR__ . '/includes/config.php';
-$page_title = 'Convert Searches to WhatsApp Requests';
-$page_desc = 'IdleForged builds conversion-focused landing pages for local service businesses, designed to turn Google searches into direct WhatsApp estimate requests.';
+$page_title = 'WhatsApp Lead Pages for Lagos Service Businesses. Live in 2 Business Days';
+$page_desc = 'IdleForged builds conversion-focused landing pages for Lagos service businesses. roofing, solar, borehole, aluminum, interlocking, POP ceiling. Visitors land, trust you fast, and tap to WhatsApp.';
 require_once __DIR__ . '/includes/head.php';
 require_once __DIR__ . '/includes/nav.php';
 ?>
@@ -22,42 +22,71 @@ require_once __DIR__ . '/includes/nav.php';
 
       <!-- Left: copy -->
       <div class="col-lg-6 hero-text-col">
-        <div class="hero-eyebrow">
+        <!-- <div class="hero-eyebrow">
           <span class="hero-eyebrow-dot"></span>
-          WhatsApp-first conversions
-        </div>
+          For Lagos service businesses
+        </div> -->
         <h1 class="hero-title" id="hero-headline">
-          Turn your Google searches into
-          <em>direct estimate requests</em>
+          Your next customer is searching.
+          <em>Is your page ready for them?</em>
         </h1>
         <p class="lead">
-          We build focused landing pages for service businesses, roofing, solar, borehole, and more. Visitors land, trust you fast, and tap to WhatsApp.
+          Let us make sure that once visitors land on your page, they see exactly why you're the right call, and tap to contact you. in under 60 seconds.
         </p>
+
+        <ul class="hero-bullets">
+          <li>
+            <span class="hero-bullet-check">✓</span>
+            <span>Live in <strong>2 business days</strong>. from your brief to a working page</span>
+          </li>
+          <li>
+            <span class="hero-bullet-check">✓</span>
+            <span>One clear path: visitor arrives → reads your offer → taps WhatsApp</span>
+          </li>
+          <li>
+            <span class="hero-bullet-check">✓</span>
+            <span>Works with traffic you already have. Google, referrals, social, or ads</span>
+          </li>
+          <li>
+            <span class="hero-bullet-check">✓</span>
+            <span>You see a preview before we publish. changes handled same day</span>
+          </li>
+          <li>
+            <span class="hero-bullet-check">✓</span>
+            <span>One-time fee. No monthly retainer. <strong>You own the files.</strong></span>
+          </li>
+        </ul>
+
         <div class="hero-actions">
-          <a href="<?= whatsapp_link() ?>" class="btn btn-wa btn-lg" target="_blank" rel="noopener">
+          <a href="<?= whatsapp_link('Hi IdleForged, I\'d like a free review of my current page. My business is: ') ?>" class="btn btn-wa btn-lg" target="_blank" rel="noopener">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="margin-right:8px;vertical-align:-2px" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-            Chat on WhatsApp
+            Get a free page review
           </a>
           <a href="<?= BASE_URL ?>/demos.php" class="btn btn-hero-outline btn-lg">
-            View demos
+            See live demos
           </a>
         </div>
         <div class="hero-meta">
           <div class="hero-meta-item">
             <span class="hero-meta-dot"></span>
-            Live in 48 hrs
+            Live in 2 business days
           </div>
           <div class="hero-meta-sep">·</div>
           <div class="hero-meta-item">
             <span class="hero-meta-dot"></span>
-            Replies within 1 business day
+            Reply within 1 business day
+          </div>
+          <div class="hero-meta-sep">·</div>
+          <div class="hero-meta-item">
+            <span class="hero-meta-dot"></span>
+            15 years building for Lagos trades
           </div>
         </div>
       </div>
 
       <!-- Right: WhatsApp phone mockup -->
       <div class="col-lg-6 d-flex justify-content-center align-items-center">
-        <div class="phone-wrap" role="img" aria-label="Live WhatsApp chat demo, a customer requests a roofing estimate and receives an instant reply">
+        <div class="phone-wrap" role="img" aria-label="Live WhatsApp chat demo. a customer requests a roofing estimate and receives an instant reply">
 
           <!-- Phone shell -->
           <div class="phone-shell">
@@ -144,7 +173,7 @@ require_once __DIR__ . '/includes/nav.php';
 
 <style>
 /* ====================================================
-   HERO, Immersive animated hero with phone mockup
+   HERO. Immersive animated hero with phone mockup
    ==================================================== */
 
 .hero {
@@ -280,11 +309,36 @@ require_once __DIR__ . '/includes/nav.php';
   max-width: 480px;
 }
 
+/* Hero bullet list */
+.hero-bullets {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0;
+}
+.hero-bullets li {
+  display: flex;
+  gap: 0.7rem;
+  align-items: flex-start;
+  margin-bottom: 0.6rem;
+  color: rgba(255,255,255,0.75);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+.hero-bullet-check {
+  color: #4ADE80;
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 0.05rem;
+}
+.hero-bullets strong {
+  color: #fff;
+}
+
 .hero-actions {
   display: flex;
   gap: 0.85rem;
   flex-wrap: wrap;
-  margin-top: 2.25rem;
+  margin-top: 2rem;
 }
 
 .btn-hero-outline {
@@ -308,8 +362,9 @@ require_once __DIR__ . '/includes/nav.php';
   align-items: center;
   gap: 0.6rem;
   margin-top: 1.75rem;
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   color: rgba(255,255,255,0.4);
+  flex-wrap: wrap;
 }
 
 .hero-meta-item {
@@ -726,6 +781,83 @@ require_once __DIR__ . '/includes/nav.php';
   .phone-float { display: none; }
   .phone-shell { width: 220px; height: 450px; }
 }
+
+/* ====================================================
+   DEMOS GRID. service category tiles
+   ==================================================== */
+.demos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+@media (max-width: 767px) {
+  .demos-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 480px) {
+  .demos-grid { grid-template-columns: repeat(2, 1fr); gap: 0.65rem; }
+}
+
+.demo-tile {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.25rem 1rem;
+  text-align: center;
+  text-decoration: none;
+  color: var(--text-body);
+  transition: border-color 200ms ease, transform 200ms ease, box-shadow 200ms ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.55rem;
+}
+.demo-tile:hover {
+  border-color: var(--primary);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  color: var(--text-body);
+  text-decoration: none;
+}
+.demo-tile-icon {
+  font-size: 1.6rem;
+  line-height: 1;
+}
+.demo-tile-label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-body);
+}
+
+/* ====================================================
+   GUARANTEE BLOCK
+   ==================================================== */
+.guarantee-block {
+  border: 1.5px solid var(--border);
+  border-left: 4px solid var(--primary);
+  border-radius: 12px;
+  padding: 1.75rem 2rem;
+  background: var(--surface);
+}
+.guarantee-block h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.75rem;
+}
+.guarantee-block p {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  line-height: 1.75;
+  margin-bottom: 0.5rem;
+}
+.guarantee-block p:last-child { margin-bottom: 0; }
+
+/* ROI bridge section */
+.roi-bridge {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 2.5rem 2rem;
+  text-align: center;
+}
 </style>
 
 <script>
@@ -753,20 +885,20 @@ require_once __DIR__ . '/includes/nav.php';
   setInterval(updateClock, 30000);
 
   const script = [
-    { type: 'incoming', delay: 1200,  text: 'Hi, I need a roofing estimate for my 3-bedroom flat in Lekki.' },
     { type: 'status',   delay: 1600,  status: 'typing...' },
+    { type: 'incoming', delay: 1200,  text: 'Hi, I need a roofing estimate for my 3-bedroom flat in Lekki.' },
     { type: 'typing',   delay: 1600 },
-    { type: 'outgoing', delay: 3200,  text: 'Hi! Thanks for reaching out. We cover Lekki. What\'s the roof type, flat concrete, zinc, or shingles?' },
+    { type: 'outgoing', delay: 3200,  text: 'Hi! Thanks for reaching out. We cover Lekki. What\'s the roof type. flat concrete, zinc, or shingles?' },
     { type: 'status',   delay: 500,   status: 'online' },
-    { type: 'incoming', delay: 3500,  text: 'It\'s zinc. About 200sqm.' },
     { type: 'status',   delay: 800,   status: 'typing...' },
+    { type: 'incoming', delay: 4000,  text: 'It\'s zinc. About 200sqm.' },
     { type: 'typing',   delay: 800 },
-    { type: 'outgoing', delay: 2800,  text: 'Perfect. We can do a site visit this week. Are you available Thursday or Friday morning?' },
+    { type: 'outgoing', delay: 2800,  text: 'Perfect. We can do a site visit this week. Thursday or Friday morning available?' },
     { type: 'status',   delay: 500,   status: 'online' },
-    { type: 'incoming', delay: 2800,  text: 'Thursday at 10am works great!' },
     { type: 'status',   delay: 700,   status: 'typing...' },
+    { type: 'incoming', delay: 3500,  text: 'Thursday at 10am works!' },
     { type: 'typing',   delay: 700 },
-    { type: 'outgoing', delay: 2000,  text: 'Confirmed ✅ Thursday 10am. We\'ll send you our address shortly.' },
+    { type: 'outgoing', delay: 2000,  text: 'Confirmed ✅ Thursday 10am. Sending our address now.' },
     { type: 'status',   delay: 400,   status: 'online' },
     { type: 'reset',    delay: 5000 },
   ];
@@ -800,7 +932,6 @@ require_once __DIR__ . '/includes/nav.php';
     typing.style.display = 'none';
   }
 
-  // Simulate typing in input
   function typeInInput(text, cb) {
     waInputPlaceholder.style.display = 'none';
     waInputCursor.classList.remove('hidden');
@@ -839,11 +970,9 @@ require_once __DIR__ . '/includes/nav.php';
         hideTyping();
         typeInInput(s.text, () => appendMsg('outgoing', s.text));
       } else if (s.type === 'reset') {
-        // Fade out, clear, restart
         chat.style.transition = 'opacity 0.6s';
         chat.style.opacity = '0';
         setTimeout(() => {
-          // Clear all messages except date separator
           const dateSep = chat.querySelector('.wa-date-sep');
           chat.innerHTML = '';
           if (dateSep) chat.appendChild(dateSep);
@@ -858,147 +987,257 @@ require_once __DIR__ . '/includes/nav.php';
     }, s.delay);
   }
 
-  // Start after short delay
   setTimeout(runStep, 600);
 })();
 </script>
 
-<!-- TRUST STRIP -->
+
+<!-- ============================================================
+     TRUST STRIP
+     ============================================================ -->
 <section class="trust-strip" aria-label="Why IdleForged">
   <div class="container">
     <div class="row gy-4">
+
       <div class="col-sm-6 col-lg-3 reveal">
         <div class="trust-item">
           <div class="trust-icon"><i class="bi bi-lightning-charge-fill" aria-hidden="true"></i></div>
           <div>
-            <h6>Live in 48 hours</h6>
-            <p>From briefing to live page. No long design cycles.</p>
+            <h6>Live in 2 business days</h6>
+            <p>From your completed brief to a working, published page. No long design cycles, no back-and-forth delays.</p>
           </div>
         </div>
       </div>
+
       <div class="col-sm-6 col-lg-3 reveal reveal-delay-1">
         <div class="trust-item">
           <div class="trust-icon"><i class="bi bi-whatsapp" aria-hidden="true"></i></div>
           <div>
-            <h6>WhatsApp-first design</h6>
-            <p>Every page is built around one action: tap to request an estimate.</p>
+            <h6>Built around one action</h6>
+            <p>Every element on the page is designed to push a visitor toward one step. tapping to request an estimate on WhatsApp.</p>
           </div>
         </div>
       </div>
+
       <div class="col-sm-6 col-lg-3 reveal reveal-delay-2">
         <div class="trust-item">
-          <div class="trust-icon"><i class="bi bi-bar-chart-fill" aria-hidden="true"></i></div>
+          <div class="trust-icon"><i class="bi bi-shield-check-fill" aria-hidden="true"></i></div>
           <div>
-            <h6>Trackable results</h6>
-            <p>Know which traffic source sends the most requests. Optional lead log included.</p>
+            <h6>You approve before we publish</h6>
+            <p>You see a live preview of the page. Request changes, we fix them same day. Nothing goes live until you say so.</p>
           </div>
         </div>
       </div>
+
       <div class="col-sm-6 col-lg-3 reveal reveal-delay-3">
         <div class="trust-item">
-          <div class="trust-icon"><i class="bi bi-phone-fill" aria-hidden="true"></i></div>
+          <div class="trust-icon"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></div>
           <div>
-            <h6>Mobile-first pages</h6>
-            <p>Your customers browse on phones. So are your pages. Fast, clean, clear.</p>
+            <h6>No lock-in</h6>
+            <p>One-time fee. No monthly retainer. Once you pay, the page files are yours to keep, host anywhere, and own forever.</p>
           </div>
         </div>
       </div>
+
     </div>
   </div>
 </section>
 
-<!-- HOW IT WORKS -->
-<section class="section-py" aria-labelledby="how-heading">
+
+<!-- ============================================================
+     DEMOS. live example pages (replaces testimonials)
+     ============================================================ -->
+<section class="section-py" aria-labelledby="demos-heading">
+  <div class="container">
+    <div class="row justify-content-center mb-5">
+      <div class="col-lg-7 text-center">
+        <span class="section-label">See it working</span>
+        <h2 class="section-title" id="demos-heading">3 live example pages. built for Lagos trades</h2>
+        <p class="section-intro mx-auto">
+          These are real, working pages. not mockups. Open one on your phone and see exactly what your customers would see. Every page has a live WhatsApp button, mobile-optimised layout, and conversion copy written for that specific service.
+        </p>
+      </div>
+    </div>
+
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="demos-grid reveal">
+          <a href="<?= BASE_URL ?>/demos.php" class="demo-tile">
+            <span class="demo-tile-icon">🏠</span>
+            <span class="demo-tile-label">Roofing</span>
+          </a>
+          <a href="<?= BASE_URL ?>/demos.php" class="demo-tile">
+            <span class="demo-tile-icon">☀️</span>
+            <span class="demo-tile-label">Solar</span>
+          </a>
+          <a href="<?= BASE_URL ?>/demos.php" class="demo-tile">
+            <span class="demo-tile-icon">💧</span>
+            <span class="demo-tile-label">Borehole</span>
+          </a>
+          <!-- <a href="<?= BASE_URL ?>/demos.php" class="demo-tile">
+            <span class="demo-tile-icon">🪟</span>
+            <span class="demo-tile-label">Aluminum</span>
+          </a>
+          <a href="<?= BASE_URL ?>/demos.php" class="demo-tile">
+            <span class="demo-tile-icon">🧱</span>
+            <span class="demo-tile-label">Interlocking</span>
+          </a>
+          <a href="<?= BASE_URL ?>/demos.php" class="demo-tile">
+            <span class="demo-tile-icon">🪄</span>
+            <span class="demo-tile-label">POP Ceiling</span>
+          </a> -->
+        </div>
+
+        <p class="text-center mt-4" style="font-size:0.85rem; color:var(--text-muted);">
+          Don't see your service? <a href="<?= whatsapp_link('Hi IdleForged, my business is not on your demos list. Can you build a page for: ') ?>" target="_blank" rel="noopener" style="font-weight:600;">Ask us on WhatsApp →</a>
+        </p>
+      </div>
+    </div>
+
+    <!-- Credibility bar -->
+    <div class="row justify-content-center mt-5">
+      <div class="col-lg-9">
+        <div class="notice" style="text-align:center;">
+          <strong>15 years building for Lagos trades.</strong> We understand the customer questions, the objections, the price sensitivities, and the trust signals that make a Lagos service business page convert. because we've been working in this market for over a decade and a half.
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+     HOW IT WORKS
+     ============================================================ -->
+<section class="section-py bg-alt" aria-labelledby="how-heading">
   <div class="container">
     <div class="row justify-content-center mb-5">
       <div class="col-lg-7 text-center">
         <span class="section-label">The process</span>
-        <h2 class="section-title" id="how-heading">Three steps from brief to live</h2>
-        <p class="section-intro mx-auto">We keep it simple. You run the business. We handle the conversion page.</p>
+        <h2 class="section-title" id="how-heading">From brief to live page in 3 steps</h2>
+        <p class="section-intro mx-auto">You run the business. We handle the page. No technical knowledge needed on your end.</p>
       </div>
     </div>
     <div class="row gy-4 steps-row position-relative">
       <div class="step-connector"></div>
       <div class="step-connector" style="left: calc(53.33% - 22px);"></div>
+
       <div class="col-lg-4 reveal">
         <div class="card-if h-100">
           <div class="step-number">1</div>
-          <h3>Audit</h3>
-          <p class="text-muted" style="font-size:0.92rem;">We look at your current online presence, what exists, what's missing, what's losing you leads. You fill a short brief. We ask a few specific questions.</p>
-          <p style="font-size:0.85rem; color: var(--text-light);">Takes about 15 minutes on your end.</p>
+          <h3>Brief. 15 minutes</h3>
+          <p class="text-muted" style="font-size:0.92rem;">We send you a short form. You tell us your service, your area in Lagos, your WhatsApp number, and 2–3 reasons a customer should pick you over the next person. Any photos of past work go in too.</p>
+          <p style="font-size:0.85rem; color: var(--text-light);">No calls required. No lengthy documents. 15 minutes, done.</p>
         </div>
       </div>
+
       <div class="col-lg-4 reveal reveal-delay-1">
         <div class="card-if h-100">
           <div class="step-number">2</div>
-          <h3>Build</h3>
-          <p class="text-muted" style="font-size:0.92rem;">We write the copy, structure the page, and optimize for WhatsApp conversions. You see a working version before it goes live. Feedback handled same day.</p>
-          <p style="font-size:0.85rem; color: var(--text-light);">Typically done within 48 hours.</p>
+          <h3>Build. 2 business days</h3>
+          <p class="text-muted" style="font-size:0.92rem;">We write the conversion copy, build the page around your WhatsApp button, and optimise everything for mobile. You receive a preview link. Review it, note any changes via WhatsApp. we fix them the same day.</p>
+          <p style="font-size:0.85rem; color: var(--text-light);">Nothing goes live until you approve it.</p>
         </div>
       </div>
+
       <div class="col-lg-4 reveal reveal-delay-2">
         <div class="card-if h-100">
           <div class="step-number">3</div>
-          <h3>Launch</h3>
-          <p class="text-muted" style="font-size:0.92rem;">Page goes live on your subdomain or domain. We connect your WhatsApp. If you have ads running or want to start, we set up the tracking link. Done.</p>
-          <p style="font-size:0.85rem; color: var(--text-light);">Optional ad setup available from day one.</p>
+          <h3>Launch. and start receiving leads</h3>
+          <p class="text-muted" style="font-size:0.92rem;">Page goes live on your domain or our subdomain. your choice. Your WhatsApp is connected and tested. If you're on the Growth System or Lead Engine package, tracking is live from day one so you can see where your enquiries come from.</p>
+          <p style="font-size:0.85rem; color: var(--text-light);">Optional ad setup available immediately after launch.</p>
         </div>
       </div>
+
     </div>
   </div>
 </section>
 
-<!-- WHAT WE MEASURE -->
-<section class="section-py bg-alt" aria-labelledby="metrics-heading">
+
+<!-- ============================================================
+     WHAT WE TRACK
+     ============================================================ -->
+<section class="section-py" aria-labelledby="metrics-heading">
   <div class="container">
     <div class="row justify-content-center mb-5">
       <div class="col-lg-7 text-center">
         <span class="section-label">Accountability</span>
-        <h2 class="section-title" id="metrics-heading">What we track, and what it means</h2>
-        <p class="section-intro mx-auto">We don't just build and disappear. These are the numbers that tell you if the page is doing its job.</p>
+        <h2 class="section-title" id="metrics-heading">You'll know if the page is working</h2>
+        <p class="section-intro mx-auto">We don't build and disappear. From the Growth System package upward, these are the numbers you'll see from day one.</p>
       </div>
     </div>
     <div class="row gy-4">
+
       <div class="col-md-4 reveal">
         <div class="metric-card">
           <div class="metric-icon"><i class="bi bi-cursor-fill" aria-hidden="true"></i></div>
-          <h5>Inquiry rate</h5>
-          <p class="text-muted" style="font-size:0.88rem;">What percentage of visitors tap your WhatsApp button. A baseline lets you see if changes improve it, or if traffic quality is the issue.</p>
+          <h5>WhatsApp tap rate</h5>
+          <p class="text-muted" style="font-size:0.88rem;">What percentage of people who land on your page actually tap the WhatsApp button. A low tap rate tells you the page copy needs work. A high tap rate tells you it's doing its job.</p>
         </div>
       </div>
+
       <div class="col-md-4 reveal reveal-delay-1">
         <div class="metric-card">
           <div class="metric-icon"><i class="bi bi-stopwatch-fill" aria-hidden="true"></i></div>
           <h5>Time to first response</h5>
-          <p class="text-muted" style="font-size:0.88rem;">How fast you (or your team) reply to a new WhatsApp message. Faster response means fewer cold leads. We help you see the pattern.</p>
+          <p class="text-muted" style="font-size:0.88rem;">How fast you reply when a new WhatsApp enquiry arrives. Leads that wait longer than 10 minutes go cold fast in Lagos. Tracking this shows you where you're losing deals after the tap.</p>
         </div>
       </div>
+
       <div class="col-md-4 reveal reveal-delay-2">
         <div class="metric-card">
           <div class="metric-icon"><i class="bi bi-funnel-fill" aria-hidden="true"></i></div>
-          <h5>Lead source quality</h5>
-          <p class="text-muted" style="font-size:0.88rem;">Where your best leads come from, Google, referral, a specific ad. Optional UTM tracking shows which channels earn their spend and which don't.</p>
+          <h5>Lead source</h5>
+          <p class="text-muted" style="font-size:0.88rem;">Where your enquiries come from. Google organic, referral, a specific ad campaign, or social. UTM tracking shows exactly which channel is worth your time and which isn't worth a naira more.</p>
         </div>
       </div>
+
     </div>
     <div class="row mt-4">
       <div class="col-lg-8 offset-lg-2">
         <div class="notice">
-          <strong>Honest note:</strong> We don't guarantee specific lead volumes. No one can, it depends on your service area, competition, and ad budget. What we can guarantee is a page built correctly to convert the traffic that does arrive.
+          <strong>Honest note:</strong> We don't guarantee specific lead volumes. that depends on your service area, your competition, and whether you're driving traffic. What the page guarantees is that every visitor who does arrive has one clear, frictionless path to contact you. That's what we build and stand behind.
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- PRICING -->
+
+<!-- ============================================================
+     ROI BRIDGE. before pricing
+     ============================================================ -->
+<section class="section-py bg-alt" aria-label="Cost context">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="roi-bridge reveal">
+          <span class="section-label d-block mb-3" style="text-align:center;">Before you look at prices</span>
+          <h2 class="section-title text-center" style="font-size:clamp(1.4rem,3vw,2rem); margin-bottom:1rem;">What is one missed job actually costing you?</h2>
+          <p style="font-size:0.95rem; color:var(--text-muted); text-align:center; max-width:580px; margin:0 auto 1rem;">
+            A roofing job in Lagos typically runs ₦500,000–₦2,000,000+. A solar installation or borehole, similar. If your current page is letting even one customer a month leave without contacting you, you're already paying more than any package here costs. every single month.
+          </p>
+          <p style="font-size:0.85rem; color:var(--text-muted); text-align:center;">
+            These are one-time setup fees. No monthly subscription. No hidden retainer. Once you pay, the page is yours.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     PRICING
+     ============================================================ -->
 <section class="section-py" id="pricing" aria-labelledby="pricing-heading">
   <div class="container">
     <div class="row justify-content-center mb-5">
       <div class="col-lg-7 text-center">
         <span class="section-label">Packages</span>
-        <h2 class="section-title" id="pricing-heading">Straightforward pricing</h2>
-        <p class="section-intro mx-auto">Pick the package that fits where your business is right now. You can start small and add on later.</p>
+        <h2 class="section-title" id="pricing-heading">Pick where you want to start</h2>
+        <p class="section-intro mx-auto">Start with Capture Page if you need a working lead page fast. Move to Growth System when you want to know exactly what's converting. Choose Lead Engine when you're ready to run paid ads on top of it.</p>
       </div>
     </div>
     <div class="row gy-4 align-items-stretch">
@@ -1007,19 +1246,20 @@ require_once __DIR__ . '/includes/nav.php';
       <div class="col-lg-4 reveal">
         <div class="pricing-card">
           <h5>Capture Page</h5>
-          <div class="pricing-price">₦120,000 <small>one-time</small></div>
-          <p style="font-size:0.85rem; color:var(--text-muted);">A focused single-page site. One service, one city, one WhatsApp CTA. Done right.</p>
+          <div class="pricing-price">₦150,000 <small>one-time</small></div>
+          <p style="font-size:0.85rem; color:var(--text-muted);">One focused page. One WhatsApp button. Written and built to convert the traffic you already have, whether that's from Google, referrals, or social media.</p>
           <ul class="pricing-list">
             <li><i class="bi bi-check-circle-fill icon-check" aria-hidden="true"></i> 1 conversion-focused landing page</li>
-            <li><i class="bi bi-check-circle-fill icon-check" aria-hidden="true"></i> WhatsApp button with prefilled message</li>
-            <li><i class="bi bi-check-circle-fill icon-check" aria-hidden="true"></i> Mobile-first responsive build</li>
-            <li><i class="bi bi-check-circle-fill icon-check" aria-hidden="true"></i> Basic on-page SEO setup</li>
-            <li><i class="bi bi-check-circle-fill icon-check" aria-hidden="true"></i> Deployed to subdomain</li>
-            <li><i class="bi bi-dash-circle icon-opt" aria-hidden="true"></i> Lead tracking, not included</li>
-            <li><i class="bi bi-dash-circle icon-opt" aria-hidden="true"></i> Ads setup, not included</li>
+            <li><i class="bi bi-check-circle-fill icon-check" aria-hidden="true"></i> WhatsApp button. pre-filled with your service enquiry</li>
+            <li><i class="bi bi-check-circle-fill icon-check" aria-hidden="true"></i> Mobile-first, fast-loading build</li>
+            <li><i class="bi bi-check-circle-fill icon-check" aria-hidden="true"></i> On-page SEO setup (title, meta, schema)</li>
+            <li><i class="bi bi-check-circle-fill icon-check" aria-hidden="true"></i> Preview + revision round before go-live</li>
+            <li><i class="bi bi-check-circle-fill icon-check" aria-hidden="true"></i> Hosted on your domain or our subdomain</li>
+            <li><i class="bi bi-dash-circle icon-opt" aria-hidden="true"></i> Lead tracking. not included (available as add-on)</li>
+            <li><i class="bi bi-dash-circle icon-opt" aria-hidden="true"></i> Ad campaign setup. not included</li>
           </ul>
-          <a href="<?= whatsapp_link('Hi IdleForged, I\'m interested in the Capture Page package.') ?>" class="btn btn-outline-primary w-100" target="_blank" rel="noopener">
-            Get started
+          <a href="<?= whatsapp_link('Hi IdleForged, I\'m interested in the Capture Page (₦150,000). My business is: ') ?>" class="btn btn-outline-primary w-100" target="_blank" rel="noopener">
+            Start with Capture Page
           </a>
         </div>
       </div>
@@ -1029,18 +1269,18 @@ require_once __DIR__ . '/includes/nav.php';
         <div class="pricing-card featured">
           <span class="pricing-badge">Most popular</span>
           <h5>Growth System</h5>
-          <div class="pricing-price">₦180,000 <small>one-time</small></div>
-          <p style="font-size:0.85rem; color:var(--text-muted);">The Capture Page plus lead logging and traffic tracking. You'll know where every inquiry came from.</p>
+          <div class="pricing-price">₦200,000 <small>one-time</small></div>
+          <p style="font-size:0.85rem; color:var(--text-muted);">Everything in Capture Page, plus full tracking so you can see which traffic is sending WhatsApp enquiries. and which isn't worth spending more on.</p>
           <ul class="pricing-list">
             <li><i class="bi bi-check-circle-fill icon-check" aria-hidden="true"></i> Everything in Capture Page</li>
-            <li><i class="bi bi-check-circle-fill icon-check" aria-hidden="true"></i> UTM lead tracking setup</li>
-            <li><i class="bi bi-check-circle-fill icon-check" aria-hidden="true"></i> Google Analytics 4 connection</li>
-            <li><i class="bi bi-check-circle-fill icon-check" aria-hidden="true"></i> WhatsApp click tracking</li>
-            <li><i class="bi bi-check-circle-fill icon-check" aria-hidden="true"></i> 30-day check-in call</li>
-            <li><i class="bi bi-dash-circle icon-opt" aria-hidden="true"></i> Ads setup, optional add-on</li>
+            <li><i class="bi bi-check-circle-fill icon-check" aria-hidden="true"></i> WhatsApp click tracking (event-level)</li>
+            <li><i class="bi bi-check-circle-fill icon-check" aria-hidden="true"></i> Google Analytics 4. connected from day one</li>
+            <li><i class="bi bi-check-circle-fill icon-check" aria-hidden="true"></i> UTM tracking. know which campaign, which source</li>
+            <li><i class="bi bi-check-circle-fill icon-check" aria-hidden="true"></i> 30-day check-in call. we review what the data shows</li>
+            <li><i class="bi bi-dash-circle icon-opt" aria-hidden="true"></i> Ad campaign setup. available as add-on</li>
           </ul>
-          <a href="<?= whatsapp_link('Hi IdleForged, I\'m interested in the Growth System package.') ?>" class="btn btn-wa w-100" target="_blank" rel="noopener">
-            <i class="bi bi-whatsapp me-1" aria-hidden="true"></i> Get started
+          <a href="<?= whatsapp_link('Hi IdleForged, I\'m interested in the Growth System (₦200,000). My business is: ') ?>" class="btn btn-wa w-100" target="_blank" rel="noopener">
+            <i class="bi bi-whatsapp me-1" aria-hidden="true"></i> Start with Growth System
           </a>
         </div>
       </div>
@@ -1049,18 +1289,18 @@ require_once __DIR__ . '/includes/nav.php';
       <div class="col-lg-4 reveal reveal-delay-2">
         <div class="pricing-card">
           <h5>Lead Engine</h5>
-          <div class="pricing-price">₦250,000 <small>one-time</small></div>
-          <p style="font-size:0.85rem; color:var(--text-muted);">Full setup: page, tracking, and Google Ads or Meta Ads configured and ready to run. You manage the ad spend.</p>
+          <div class="pricing-price">₦300,000 <small>one-time</small></div>
+          <p style="font-size:0.85rem; color:var(--text-muted);">Full setup: page, tracking, and a Google Ads or Meta Ads campaign fully built and ready to run. You control the ad spend. it goes directly to Google or Meta.</p>
           <ul class="pricing-list">
             <li><i class="bi bi-check-circle-fill icon-check" aria-hidden="true"></i> Everything in Growth System</li>
-            <li><i class="bi bi-check-circle-fill icon-check" aria-hidden="true"></i> Google Ads or Meta Ads setup</li>
-            <li><i class="bi bi-check-circle-fill icon-check" aria-hidden="true"></i> Keyword research for your niche</li>
-            <li><i class="bi bi-check-circle-fill icon-check" aria-hidden="true"></i> Conversion-optimized ad copy</li>
+            <li><i class="bi bi-check-circle-fill icon-check" aria-hidden="true"></i> Google Ads or Meta Ads. fully configured</li>
+            <li><i class="bi bi-check-circle-fill icon-check" aria-hidden="true"></i> Keyword research for your service + your Lagos area</li>
+            <li><i class="bi bi-check-circle-fill icon-check" aria-hidden="true"></i> Conversion-optimised ad copy written for you</li>
             <li><i class="bi bi-check-circle-fill icon-check" aria-hidden="true"></i> 60-day check-in call</li>
-            <li><i class="bi bi-info-circle icon-opt" aria-hidden="true"></i> Ad spend is paid to Google/Meta directly by you</li>
+            <li><i class="bi bi-info-circle icon-opt" aria-hidden="true"></i> Ad spend paid directly to Google / Meta by you</li>
           </ul>
-          <a href="<?= whatsapp_link('Hi IdleForged, I\'m interested in the Lead Engine package.') ?>" class="btn btn-outline-primary w-100" target="_blank" rel="noopener">
-            Get started
+          <a href="<?= whatsapp_link('Hi IdleForged, I\'m interested in the Lead Engine (₦300,000). My business is: ') ?>" class="btn btn-outline-primary w-100" target="_blank" rel="noopener">
+            Start with Lead Engine
           </a>
         </div>
       </div>
@@ -1068,14 +1308,42 @@ require_once __DIR__ . '/includes/nav.php';
     </div>
     <div class="row mt-4">
       <div class="col-12 text-center">
-        <p class="text-muted" style="font-size:0.85rem;">All prices are one-time setup fees. Monthly ad spend (if running ads) is paid separately, directly to Google or Meta. No hidden retainers.</p>
+        <p class="text-muted" style="font-size:0.85rem;">All prices are one-time setup fees. Ad spend, if running ads, is paid separately and directly to Google or Meta. not to us. No hidden retainers. You own the page files once complete.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- FAQ -->
-<section class="section-py bg-alt" aria-labelledby="faq-heading">
+
+<!-- ============================================================
+     GUARANTEE / RISK REVERSAL
+     ============================================================ -->
+<section class="section-py bg-alt" aria-label="Our guarantee">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-7">
+        <div class="guarantee-block reveal">
+          <h3>What happens if you're not happy with the page?</h3>
+          <p>
+            Before we publish anything, you get a full working preview of the page. on your phone, on desktop, exactly as your customers would see it. If the copy isn't right, the layout needs adjusting, or the WhatsApp button message isn't worded the way you want. tell us via WhatsApp and we fix it the same day.
+          </p>
+          <p>
+            We do not go live until you've reviewed it and given the go-ahead. There's no risk of a page going out that doesn't represent your business correctly.
+          </p>
+          <p style="color:var(--text-body);">
+            <strong>What we don't promise:</strong> a specific number of leads. That depends on how much traffic your page receives, your service area, and your competition. factors outside a web page. What the page guarantees is that every visitor who does arrive has one clear, frictionless path to tap and contact you. That's what we build and stand behind.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     FAQ
+     ============================================================ -->
+<section class="section-py" aria-labelledby="faq-heading">
   <div class="container">
     <div class="row justify-content-center">
       <div class="col-lg-8">
@@ -1086,12 +1354,12 @@ require_once __DIR__ . '/includes/nav.php';
           <div class="accordion-item">
             <h3 class="accordion-header">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="false">
-                I already have a website. Why do I need this?
+                I already have a website. Why do I need a separate landing page?
               </button>
             </h3>
             <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
               <div class="accordion-body">
-                Most service business websites were built to look good, not to convert visitors. If people are landing on your site and leaving without sending a message, the issue is usually the page, not the traffic. A focused landing page solves one problem: getting a visitor to contact you via WhatsApp. It doesn't replace your main site; it handles paid or local search traffic more effectively.
+                Your main website was built to cover everything your business does. your history, your services, your contact page, all of it. That's fine for someone who is researching you. But a customer who just found you on Google after searching "roofing contractor Lekki" needs to see one thing: that you're the right choice, and how to contact you right now. A page that tries to do too much kills that moment. A focused landing page handles that one job. and handles it well.
               </div>
             </div>
           </div>
@@ -1099,12 +1367,12 @@ require_once __DIR__ . '/includes/nav.php';
           <div class="accordion-item">
             <h3 class="accordion-header">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false">
-                How long does it take to go live?
+                How does the 2-business-day build actually work?
               </button>
             </h3>
             <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
               <div class="accordion-body">
-                Typically 48 hours from the point we have your information, your service, service area, photos if you have them, and a few key details about what makes you the right choice. We send a preview before launching. You review it, request changes, and we publish.
+                Once you complete our short brief. your service, your area in Lagos, your WhatsApp number, what makes you the right choice, and any photos you have. the clock starts. We build the page, write the copy, connect your WhatsApp button, and send you a preview link within 2 business days. You review it on your phone. You request any changes via WhatsApp, we turn them around the same day. We go live when you approve. If the brief comes in on a Friday, the 2-day window starts Monday morning.
               </div>
             </div>
           </div>
@@ -1112,12 +1380,12 @@ require_once __DIR__ . '/includes/nav.php';
           <div class="accordion-item">
             <h3 class="accordion-header">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false">
-                Who owns the page after it's built?
+                Who owns the page once it's built?
               </button>
             </h3>
             <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
               <div class="accordion-body">
-                You do. Once payment is complete, the page files are yours. If you want to host it yourself, we'll hand over the files. If we host it for you on a subdomain of idleforged.com during the launch period, we'll migrate it to your own domain whenever you're ready.
+                You do, completely. Once payment is complete, the page files are yours. If you want to host it on your own server, we hand everything over. If you'd prefer us to host it on a subdomain while you get set up, we do that. and migrate it to your own domain whenever you're ready, at no extra charge. There is no ongoing subscription, no monthly fee, and no dependency on us to keep your page running.
               </div>
             </div>
           </div>
@@ -1125,12 +1393,12 @@ require_once __DIR__ . '/includes/nav.php';
           <div class="accordion-item">
             <h3 class="accordion-header">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false">
-                Do I have to run ads?
+                Do I need to run paid ads for this to work?
               </button>
             </h3>
             <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
               <div class="accordion-body">
-                No. The Capture Page and Growth System packages don't include ads and don't require them. If you already get traffic from Google search, referrals, or social media, a better page will improve how many of those visitors contact you. Ads are an optional add-on in the Lead Engine package, and even then, you control the spend.
+                No. The Capture Page and Growth System work with whatever traffic you already have. people finding you on Google, referrals from past customers, visitors from your WhatsApp Business profile, or people you share the link with on social media. If those visitors are currently arriving at your old page and leaving without contacting you, the new page will convert more of them. Ads are an optional add-on in the Lead Engine package. You decide if and when to run them, and you control what you spend.
               </div>
             </div>
           </div>
@@ -1138,12 +1406,12 @@ require_once __DIR__ . '/includes/nav.php';
           <div class="accordion-item">
             <h3 class="accordion-header">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false">
-                What do you need from me to get started?
+                What information do you need from me to get started?
               </button>
             </h3>
             <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
               <div class="accordion-body">
-                A completed brief (we send you a short form), your WhatsApp number, your service area, your main service offering, and any photos you have of past work. That's the minimum. The more you can tell us about why customers choose you, the better the copy will be.
+                Four things: (1) your WhatsApp number, (2) your main service and the Lagos areas you cover, (3) two or three honest reasons a customer should choose you over the next person on Google, and (4) any photos of your past work that you can share. We'll send you a short brief form to collect it neatly. The more specific you are about what makes you worth calling, the sharper the page copy will be.
               </div>
             </div>
           </div>
@@ -1151,12 +1419,25 @@ require_once __DIR__ . '/includes/nav.php';
           <div class="accordion-item">
             <h3 class="accordion-header">
               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6" aria-expanded="false">
-                How do I know the page is actually getting results?
+                How will I know if the page is actually working?
               </button>
             </h3>
             <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
               <div class="accordion-body">
-                From the Growth System package upward, we install click tracking on the WhatsApp button. You'll see how many people clicked it, where they came from, and on what device. We also set up Google Analytics 4 so you have a baseline from day one. For the Capture Page, you can track manually through WhatsApp Business or we can add the analytics layer as a small add-on.
+                On the Growth System and Lead Engine packages, we install WhatsApp click tracking and connect Google Analytics 4 from day one. so you can see how many people tapped your WhatsApp button, what device they used, and which source sent them. For the Capture Page, you can track manually through WhatsApp Business (you'll see every new conversation), or add the analytics layer as a small add-on. ask us about it when you get in touch.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq7" aria-expanded="false">
+                Can I see what the pages look like before I decide?
+              </button>
+            </h3>
+            <div id="faq7" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Yes. and we recommend you do. We have 6 live working demo pages for the most common Lagos service trades: Roofing, Solar, Borehole, Aluminum, Interlocking, and POP Ceiling. Open one on your phone and you'll see exactly what your customers would experience. the layout, the WhatsApp button, how the page feels on mobile. <a href="<?= BASE_URL ?>/demos.php">View all 6 demo pages →</a>
               </div>
             </div>
           </div>
@@ -1167,24 +1448,29 @@ require_once __DIR__ . '/includes/nav.php';
   </div>
 </section>
 
-<!-- FINAL CTA -->
+
+<!-- ============================================================
+     FINAL CTA
+     ============================================================ -->
 <section class="section-py">
   <div class="container">
     <div class="cta-section reveal">
       <span class="section-label" style="color:rgba(255,255,255,0.5);">Ready to start</span>
-      <h2 class="mb-3 mt-2">Let's find out what your page should be doing</h2>
-      <p class="mb-4">Send us a message on WhatsApp or run the free audit to see where your biggest gaps are.</p>
+      <h2 class="mb-3 mt-2">Your next customer is searching right now.<br>Give them a page that's ready for them.</h2>
+      <p class="mb-4" style="max-width:500px; margin-left:auto; margin-right:auto;">
+        Message us on WhatsApp with your service and your area in Lagos. We'll review your current page. or tell you what you need if you're starting from nothing. and come back with a clear recommendation. No cost, no commitment.
+      </p>
       <div class="d-flex justify-content-center gap-3 flex-wrap">
-        <a href="<?= whatsapp_link() ?>" class="btn btn-wa btn-lg" target="_blank" rel="noopener">
-          <i class="bi bi-whatsapp me-2" aria-hidden="true"></i> Chat on WhatsApp
+        <a href="<?= whatsapp_link('Hi IdleForged, I\'d like a free review of my current page. My business is: ') ?>" class="btn btn-wa btn-lg" target="_blank" rel="noopener">
+          <i class="bi bi-whatsapp me-2" aria-hidden="true"></i> Get a free page review
         </a>
-        <a href="<?= BASE_URL ?>/audit.php" class="btn btn-outline-secondary btn-lg" style="border-color:rgba(255,255,255,0.3); color:#fff;">
-          Run free audit
-        </a>
-        <a href="<?= BASE_URL ?>/contact.php" class="btn btn-outline-secondary btn-lg" style="border-color:rgba(255,255,255,0.3); color:#fff;">
-          Send a message
+        <a href="<?= BASE_URL ?>/demos.php" class="btn btn-outline-secondary btn-lg" style="border-color:rgba(255,255,255,0.3); color:#fff;">
+          See live demos first
         </a>
       </div>
+      <p style="font-size:0.78rem; color:rgba(255,255,255,0.3); margin-top:1.25rem;">
+        We reply within 1 business day &nbsp;·&nbsp; No retainer &nbsp;·&nbsp; You own the page files &nbsp;·&nbsp; 15 years in Lagos trades
+      </p>
     </div>
   </div>
 </section>

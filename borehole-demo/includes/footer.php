@@ -1,5 +1,5 @@
 <?php
-// includes/footer.php — requires config.php loaded
+// includes/footer.php. requires config.php loaded
 global $SERVICE_AREAS, $SERVICES;
 $base_path = $base_path ?? '';
 ?>

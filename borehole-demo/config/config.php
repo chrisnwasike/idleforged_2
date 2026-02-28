@@ -1,7 +1,7 @@
 <?php
 /**
  * ============================================================
- * BOREHOLE DEMO TEMPLATE — MASTER CONFIG
+ * BOREHOLE DEMO TEMPLATE. MASTER CONFIG
  * ============================================================
  * Edit ONLY this file to customize for any client.
  * No markup changes required for standard customization.
@@ -62,7 +62,7 @@ $SERVICES = [
     ],
     [
         'title'      => 'Storage Tank Setup',
-        'short_desc' => 'Overhead tank, ground-level reservoir, or both — with piping, valve fittings, and overflow protection. Connected to your pump system.',
+        'short_desc' => 'Overhead tank, ground-level reservoir, or both. with piping, valve fittings, and overflow protection. Connected to your pump system.',
         'icon_key'   => 'tank',
         'cta'        => 'Discuss tank setup',
     ],
@@ -130,7 +130,7 @@ $SCOPE_EXCLUDED = [
 ];
 
 $SCOPE_VARIABLES = [
-    'Geology varies — harder rock or unexpected formations may increase drilling time',
+    'Geology varies. harder rock or unexpected formations may increase drilling time',
     'Required depth may increase if water-bearing zone is deeper than expected',
     'If site access requires special rig configuration, mobilisation cost may differ',
     'Water quality test results may indicate need for filtration (quoted separately)',
@@ -140,7 +140,7 @@ $SCOPE_VARIABLES = [
 define('DRILLING_NOTES',
     'Depth and water yield depend on local geology, which varies across Lagos. ' .
     'We cannot guarantee a specific yield before drilling. ' .
-    'Our site survey helps estimate likely depth and reduces risk — but drilling always carries some uncertainty. ' .
+    'Our site survey helps estimate likely depth and reduces risk. but drilling always carries some uncertainty. ' .
     'We explain this clearly before you commit.'
 );
 
@@ -172,7 +172,7 @@ $PROOF_POINTS = [
 
 // ── Trust bullets (hero) ─────────────────────────────────
 $TRUST_BULLETS = [
-    'Written scope and quote before any mobilisation — no surprises on the bill.',
+    'Written scope and quote before any mobilisation. no surprises on the bill.',
     'Every borehole is flushed, developed, and test-pumped before handover.',
     'After-sales support: pump faults, servicing, and water quality follow-ups.',
 ];
@@ -193,14 +193,14 @@ define('YEARS_EXPERIENCE', 13);
 
 // ── Gallery images ────────────────────────────────────────
 $GALLERY_IMAGES = [
-    ['path' => 'assets/img/rig-1.png',    'caption' => 'Rig mobilisation — Lekki'],
-    ['path' => 'assets/img/rig-2.png',    'caption' => 'Drilling in progress — Gbagada'],
-    ['path' => 'assets/img/rig-3.png',    'caption' => 'Casing installation — Ajah'],
-    ['path' => 'assets/img/pump-1.png',   'caption' => 'Submersible pump install — VI'],
-    ['path' => 'assets/img/tank-1.png',   'caption' => 'Tank & piping — Ikeja'],
-    ['path' => 'assets/img/test-1.png',   'caption' => 'Test pumping — Surulere'],
-    ['path' => 'assets/img/casting-1.png', 'caption' => 'Casing detail — Ikoyi'],
-    ['path' => 'assets/img/complete-1.png','caption' => 'Completed borehole — Maryland'],
+    ['path' => 'assets/img/rig-1.png',    'caption' => 'Rig mobilisation. Lekki'],
+    ['path' => 'assets/img/rig-2.png',    'caption' => 'Drilling in progress. Gbagada'],
+    ['path' => 'assets/img/rig-3.png',    'caption' => 'Casing installation. Ajah'],
+    ['path' => 'assets/img/pump-1.png',   'caption' => 'Submersible pump install. VI'],
+    ['path' => 'assets/img/tank-1.png',   'caption' => 'Tank & piping. Ikeja'],
+    ['path' => 'assets/img/test-1.png',   'caption' => 'Test pumping. Surulere'],
+    ['path' => 'assets/img/casting-1.png', 'caption' => 'Casing detail. Ikoyi'],
+    ['path' => 'assets/img/complete-1.png','caption' => 'Completed borehole. Maryland'],
 ];
 
 // ── Reviews ───────────────────────────────────────────────
@@ -208,7 +208,7 @@ $REVIEWS = [
     [
         'name'     => 'Engr. Olawale T.',
         'location' => 'Lekki Phase 1',
-        'text'     => 'They came to survey before quoting anything. The quote was detailed — every line item explained. Drilling took two days, test pumping done properly, and I got a written handover. That\'s how it should be done.',
+        'text'     => 'They came to survey before quoting anything. The quote was detailed. every line item explained. Drilling took two days, test pumping done properly, and I got a written handover. That\'s how it should be done.',
         'rating'   => 5,
     ],
     [
@@ -236,7 +236,7 @@ define('WORKING_HOURS',       'Mon – Sat, 7am – 6pm');
 define('WORKING_HOURS_SHORT', 'Mon–Sat 7am–6pm');
 
 // ── Logo ─────────────────────────────────────────────────
-define('LOGO_PATH', '');   // e.g. 'assets/img/logo.svg' — leave empty for text logo
+define('LOGO_PATH', '');   // e.g. 'assets/img/logo.svg'. leave empty for text logo
 define('LOGO_ALT',  BIZ_NAME . ' logo');
 
 // ── Map ───────────────────────────────────────────────────
@@ -262,7 +262,7 @@ $CHECKLIST_SECTIONS = [
             'Is there a clear, direct route into the compound for a truck or rig?',
             'Estimate the width of the narrowest entry point (gate, passage, or gap)',
             'Is the ground stable enough for heavy equipment? (mud, soft sand, slopes)',
-            'Are there overhead obstructions — cables, trees, low structures?',
+            'Are there overhead obstructions. cables, trees, low structures?',
             'Where is the nearest point the rig can park if it cannot enter fully?',
         ],
     ],
@@ -271,7 +271,7 @@ $CHECKLIST_SECTIONS = [
         'items' => [
             'Where on the plot do you want the borehole? (front, back, side)',
             'Is there space of at least 3–4 metres width around the proposed spot?',
-            'How far is the proposed location from your septic tank or soakaway? (aim for 15m+ distance as a general guide — confirm with your driller)',
+            'How far is the proposed location from your septic tank or soakaway? (aim for 15m+ distance as a general guide. confirm with your driller)',
             'How far from the nearest building foundation?',
             'Is the ground surface compacted, tiled, or bare earth?',
         ],
@@ -315,14 +315,14 @@ define('LEAD_STORAGE_PATH', __DIR__ . '/../storage/leads.json');
 // ── Demo mode ─────────────────────────────────────────────
 define('ADMIN_DEMO_MODE',  false);
 define('DEMO_BANNER_TEXT',
-    'Demo Template — Your branding replaces this within 48 hours. ' .
+    'Demo Template. Your branding replaces this within 48 hours. ' .
     '<a href="https://wa.me/2348000000000?text=Hi+IdeaForge+%E2%80%94+I+want+the+borehole+template" ' .
     'target="_blank" rel="noopener" style="color:#fff;font-weight:700;text-decoration:underline;">Get yours →</a>'
 );
 
 // ── Utility helpers ───────────────────────────────────────
 function wa_link(string $msg = ''): string {
-    $m = $msg ?: 'Hi DeepWell Drillers — I\'d like to discuss a borehole project.';
+    $m = $msg ?: 'Hi DeepWell Drillers. I\'d like to discuss a borehole project.';
     return 'https://wa.me/' . WA_NUMBER . '?text=' . rawurlencode($m);
 }
 

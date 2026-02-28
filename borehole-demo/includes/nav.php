@@ -1,10 +1,10 @@
 <?php
-// includes/nav.php — requires config.php loaded
+// includes/nav.php. requires config.php loaded
 $base_path = $base_path ?? '';
 ?>
 <nav class="site-nav navbar navbar-expand-lg" id="siteNav" aria-label="Main navigation">
   <div class="container">
-    <a class="nav-logo navbar-brand" href="<?= $base_path ?>index.php#top" aria-label="<?= s(BIZ_NAME) ?> — home">
+    <a class="nav-logo navbar-brand" href="<?= $base_path ?>index.php#top" aria-label="<?= s(BIZ_NAME) ?>. home">
       <?php if (LOGO_PATH): ?>
         <img src="<?= $base_path . s(LOGO_PATH) ?>" alt="<?= s(LOGO_ALT) ?>" height="36">
       <?php else: ?>

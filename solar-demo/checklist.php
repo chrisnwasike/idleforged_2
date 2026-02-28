@@ -15,7 +15,7 @@ function _call_icon(int $size = 16): string {
 }
 
 $base_path  = '';
-$page_title = CHECKLIST_TITLE . ' — ' . BIZ_NAME;
+$page_title = CHECKLIST_TITLE . '. ' . BIZ_NAME;
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -190,7 +190,7 @@ $page_title = CHECKLIST_TITLE . ' — ' . BIZ_NAME;
             Send us your checklist answers on WhatsApp and we'll prepare a quote before we even visit.
           </p>
           <div class="d-flex justify-content-center gap-2 flex-wrap">
-            <a href="<?= wa_link('Hi ' . BIZ_NAME . ' — I\'ve completed your solar planning checklist and I\'m ready for a quote / site survey.') ?>"
+            <a href="<?= wa_link('Hi ' . BIZ_NAME . '. I\'ve completed your solar planning checklist and I\'m ready for a quote / site survey.') ?>"
                class="btn btn-wa btn-lg" target="_blank" rel="noopener">
               <?= _wa_icon(18) ?> Chat on WhatsApp
             </a>

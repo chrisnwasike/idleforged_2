@@ -1,7 +1,7 @@
 <?php
 /**
  * ============================================================
- * SOLAR DEMO TEMPLATE — MASTER CONFIG
+ * SOLAR DEMO TEMPLATE. MASTER CONFIG
  * ============================================================
  * Edit ONLY this file to customize the site for any client.
  * No markup changes needed for standard customization.
@@ -113,7 +113,7 @@ $SERVICES = [
     ],
     [
         'title'      => 'Fault & Repair',
-        'short_desc' => 'Inverter not charging? Battery draining fast? We diagnose and fix — any brand.',
+        'short_desc' => 'Inverter not charging? Battery draining fast? We diagnose and fix. any brand.',
         'icon_key'   => 'repair',
         'cta'        => 'Report a fault',
     ],
@@ -129,7 +129,7 @@ $PROOF_POINTS = [
 
 // ── Trust bullets (hero section) ─────────────────────────────
 $TRUST_BULLETS = [
-    'Every system is sized from an actual load assessment — not a standard package.',
+    'Every system is sized from an actual load assessment. not a standard package.',
     '5-year panel warranty. 2-year workmanship warranty. Written before we start.',
     'After-sales support: we pick up when you call after installation.',
 ];
@@ -147,7 +147,7 @@ define('AFTER_SALES_TEXT',
 // ── Experience ───────────────────────────────────────────────
 define('YEARS_EXPERIENCE', 8);
 
-// ── Equipment brands (plain text — no logos required) ─────────
+// ── Equipment brands (plain text. no logos required) ─────────
 $EQUIPMENT_BRANDS = [
     'Inverters'  => ['Victron Energy', 'Growatt', 'Luminous', 'Felicity Solar', 'Phocos'],
     'Batteries'  => ['Felicity Lithium', 'Ritar', 'Trojan', 'BMZ (German)'],
@@ -156,12 +156,12 @@ $EQUIPMENT_BRANDS = [
 
 // ── Gallery images ────────────────────────────────────────────
 $GALLERY_IMAGES = [
-    ['path' => 'assets/img/install-1.png', 'caption' => 'Rooftop install — Lekki duplex'],
-    ['path' => 'assets/img/install-2.png', 'caption' => 'Inverter room — Gbagada office'],
-    ['path' => 'assets/img/install-3.png', 'caption' => 'Panel array — Ajah home'],
-    ['path' => 'assets/img/install-4.png', 'caption' => 'Battery bank — Ikeja clinic'],
-    ['path' => 'assets/img/install-5.png', 'caption' => 'Panel wiring — VI apartment'],
-    ['path' => 'assets/img/install-6.png', 'caption' => 'Completed install — Surulere'],
+    ['path' => 'assets/img/install-1.png', 'caption' => 'Rooftop install. Lekki duplex'],
+    ['path' => 'assets/img/install-2.png', 'caption' => 'Inverter room. Gbagada office'],
+    ['path' => 'assets/img/install-3.png', 'caption' => 'Panel array. Ajah home'],
+    ['path' => 'assets/img/install-4.png', 'caption' => 'Battery bank. Ikeja clinic'],
+    ['path' => 'assets/img/install-5.png', 'caption' => 'Panel wiring. VI apartment'],
+    ['path' => 'assets/img/install-6.png', 'caption' => 'Completed install. Surulere'],
 ];
 
 // ── Reviews ───────────────────────────────────────────────────
@@ -169,13 +169,13 @@ $REVIEWS = [
     [
         'name'     => 'Adewale B.',
         'location' => 'Lekki Phase 1',
-        'text'     => 'The team did a full load check before quoting anything. I\'d been told I needed a 5kVA system by two other companies — SunPower correctly sized me to a 3.5kVA and saved me significant money.',
+        'text'     => 'The team did a full load check before quoting anything. I\'d been told I needed a 5kVA system by two other companies. SunPower correctly sized me to a 3.5kVA and saved me significant money.',
         'rating'   => 5,
     ],
     [
         'name'     => 'Dr. Ngozi A.',
         'location' => 'Gbagada',
-        'text'     => 'Running our clinic on solar since they installed. The after-sales support is real — they responded to a query three weeks post-install within two hours. That\'s rare.',
+        'text'     => 'Running our clinic on solar since they installed. The after-sales support is real. they responded to a query three weeks post-install within two hours. That\'s rare.',
         'rating'   => 5,
     ],
     [
@@ -197,7 +197,7 @@ define('WORKING_HOURS',       'Mon – Sat, 8am – 6pm');
 define('WORKING_HOURS_SHORT', 'Mon–Sat 8am–6pm');
 
 // ── Logo ─────────────────────────────────────────────────────
-define('LOGO_PATH', '');    // e.g. 'assets/img/logo.svg' — leave empty for text logo
+define('LOGO_PATH', '');    // e.g. 'assets/img/logo.svg'. leave empty for text logo
 define('LOGO_ALT',  BIZ_NAME . ' logo');
 
 // ── Map ───────────────────────────────────────────────────────
@@ -218,13 +218,13 @@ define('CHECKLIST_FOOTER_NOTE',
 
 $CHECKLIST_SECTIONS = [
     [
-        'title' => 'Your Load — What you want to power',
+        'title' => 'Your Load. What you want to power',
         'items' => [
             'List every electrical device you want the solar system to run',
             'Note the wattage of each device (usually on the label or in the manual)',
             'Mark which devices are critical (must run) vs. nice-to-have',
             'Count how many of each device you have',
-            'Note if any devices have a high startup (surge) current — e.g., fridges, ACs, pumps',
+            'Note if any devices have a high startup (surge) current. e.g., fridges, ACs, pumps',
         ],
     ],
     [
@@ -272,14 +272,14 @@ define('LEAD_STORAGE_PATH', __DIR__ . '/../storage/leads.json');
 // ── Demo mode ────────────────────────────────────────────────
 define('ADMIN_DEMO_MODE',  false);
 define('DEMO_BANNER_TEXT',
-    'Demo Template — Your branding replaces this within 48 hours. ' .
+    'Demo Template. Your branding replaces this within 48 hours. ' .
     '<a href="https://wa.me/2348000000000?text=Hi+IdleForged+%E2%80%94+I+want+the+solar+template" ' .
     'target="_blank" rel="noopener" style="color:#fff;font-weight:700;text-decoration:underline;">Get yours →</a>'
 );
 
 // ── Utility helpers ───────────────────────────────────────────
 function wa_link(string $msg = ''): string {
-    $m = $msg ?: 'Hi SunPower Energy — I\'d like to discuss a solar installation.';
+    $m = $msg ?: 'Hi SunPower Energy. I\'d like to discuss a solar installation.';
     return 'https://wa.me/' . WA_NUMBER . '?text=' . rawurlencode($m);
 }
 

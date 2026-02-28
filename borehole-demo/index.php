@@ -2,7 +2,7 @@
 require_once __DIR__ . '/config/config.php';
 
 $base_path  = '';
-$page_title = BIZ_NAME . ' — ' . BIZ_TAGLINE;
+$page_title = BIZ_NAME . '. ' . BIZ_TAGLINE;
 
 // No-JS fallback for form
 $form_success = false;
@@ -159,7 +159,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['q_name'])) {
           </div>
           <h3><?= s($svc['title']) ?></h3>
           <p><?= s($svc['short_desc']) ?></p>
-          <a href="<?= wa_link('Hi ' . BIZ_NAME . ' — I need help with: ' . $svc['title']) ?>"
+          <a href="<?= wa_link('Hi ' . BIZ_NAME . '. I need help with: ' . $svc['title']) ?>"
              class="service-link" target="_blank" rel="noopener">
             <?= s($svc['cta']) ?>
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
@@ -209,7 +209,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['q_name'])) {
     <div class="row mb-5">
       <div class="col-lg-7">
         <span class="label-tag">Scope clarity</span>
-        <h2 id="scope-heading">What's included — and what isn't</h2>
+        <h2 id="scope-heading">What's included. and what isn't</h2>
         <p class="section-intro mt-2">
           Borehole projects sometimes go over budget because the scope wasn't clear at the start.
           We put everything in writing before we mobilise.
@@ -222,7 +222,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['q_name'])) {
         <div class="scope-card scope-card-included">
           <div class="scope-head scope-head-green">
             <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" style="margin-right:5px" aria-hidden="true"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-            Standard scope — included
+            Standard scope. included
           </div>
           <ul class="scope-list" aria-label="What is included">
             <?php foreach ($SCOPE_INCLUDED as $item): ?>
@@ -294,7 +294,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['q_name'])) {
           Professional-grade rig and materials on every job.
           No improvised casing, no skipping gravel pack to cut corners.
         </p>
-        <a href="<?= wa_link('Hi ' . BIZ_NAME . ' — I have a question about equipment and site requirements.') ?>"
+        <a href="<?= wa_link('Hi ' . BIZ_NAME . '. I have a question about equipment and site requirements.') ?>"
            class="btn btn-wa mt-3" target="_blank" rel="noopener">
           <?= _wa_icon(15) ?> Ask about your site
         </a>
@@ -406,7 +406,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['q_name'])) {
           <h2 id="form-heading">Request a borehole quote</h2>
           <p class="section-intro mx-auto mt-2">
             Tell us about your site and requirements.
-            We'll get back with next steps — no obligation.
+            We'll get back with next steps. no obligation.
           </p>
         </div>
 
@@ -466,7 +466,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['q_name'])) {
               <div class="col-sm-6">
                 <label class="form-label" for="q_location">Your area <span style="color:#DC2626" aria-label="required">*</span></label>
                 <select class="form-select" id="q_location" name="q_location" required>
-                  <option value="">— Select area —</option>
+                  <option value="">— Select area.</option>
                   <?php foreach ($SERVICE_AREAS as $area): ?>
                   <option><?= s($area) ?></option>
                   <?php endforeach; ?>
@@ -479,7 +479,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['q_name'])) {
               <div class="col-sm-6">
                 <label class="form-label" for="q_prop_type">Property type <span style="color:#DC2626" aria-label="required">*</span></label>
                 <select class="form-select" id="q_prop_type" name="q_prop_type" required>
-                  <option value="">— Select —</option>
+                  <option value="">— Select.</option>
                   <option>Detached home</option>
                   <option>Duplex / semi-detached</option>
                   <option>Apartment block</option>
@@ -498,7 +498,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['q_name'])) {
               <div class="col-sm-6">
                 <label class="form-label" for="q_purpose">Purpose <span style="color:#DC2626" aria-label="required">*</span></label>
                 <select class="form-select" id="q_purpose" name="q_purpose" required>
-                  <option value="">— Select —</option>
+                  <option value="">— Select.</option>
                   <option>Domestic / household use</option>
                   <option>Commercial operations</option>
                   <option>Farm / irrigation</option>
@@ -513,12 +513,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['q_name'])) {
               <div class="col-sm-6">
                 <label class="form-label" for="q_water_status">Current water situation <span style="color:#DC2626" aria-label="required">*</span></label>
                 <select class="form-select" id="q_water_status" name="q_water_status" required>
-                  <option value="">— Select —</option>
-                  <option>No borehole — relying on tanker water</option>
-                  <option>No borehole — well or hand pump only</option>
+                  <option value="">— Select.</option>
+                  <option>No borehole. relying on tanker water</option>
+                  <option>No borehole. well or hand pump only</option>
                   <option>Old borehole (not working or low yield)</option>
-                  <option>Existing borehole — needs pump replacement</option>
-                  <option>New property — no water source yet</option>
+                  <option>Existing borehole. needs pump replacement</option>
+                  <option>New property. no water source yet</option>
                   <option>Other</option>
                 </select>
                 <div class="form-error" id="q_water_status_err" role="alert">Please select your situation.</div>
@@ -528,10 +528,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['q_name'])) {
               <div class="col-sm-6">
                 <label class="form-label" for="q_access">Rig access to site</label>
                 <select class="form-select" id="q_access" name="q_access">
-                  <option value="">— Select if known —</option>
-                  <option>Easy — wide gate, clear path</option>
-                  <option>Tight — narrow entry or obstacles</option>
-                  <option>Unknown — needs site check</option>
+                  <option value="">— Select if known.</option>
+                  <option>Easy. wide gate, clear path</option>
+                  <option>Tight. narrow entry or obstacles</option>
+                  <option>Unknown. needs site check</option>
                 </select>
               </div>
 
@@ -565,11 +565,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['q_name'])) {
               <div class="col-sm-6">
                 <label class="form-label" for="q_timeline">When do you need this? <span style="color:#DC2626" aria-label="required">*</span></label>
                 <select class="form-select" id="q_timeline" name="q_timeline" required>
-                  <option value="">— Select timeline —</option>
+                  <option value="">— Select timeline.</option>
                   <option>As soon as possible</option>
                   <option>This week</option>
                   <option>This month</option>
-                  <option>Planning — not urgent yet</option>
+                  <option>Planning. not urgent yet</option>
                 </select>
                 <div class="form-error" id="q_timeline_err" role="alert">Please select a timeline.</div>
               </div>
@@ -647,7 +647,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['q_name'])) {
         $faqs = [
             [
                 'q' => 'Can you guarantee I\'ll get water, and how deep will the borehole be?',
-                'a' => 'No responsible driller can guarantee this before drilling. Water-bearing zones depend on local geology, which varies across Lagos. Depth can range from 30m to 100m+ depending on your area. A site survey helps estimate likely depth and reduces risk — but drilling always carries some uncertainty. We explain this clearly and honestly before you commit to anything.',
+                'a' => 'No responsible driller can guarantee this before drilling. Water-bearing zones depend on local geology, which varies across Lagos. Depth can range from 30m to 100m+ depending on your area. A site survey helps estimate likely depth and reduces risk. but drilling always carries some uncertainty. We explain this clearly and honestly before you commit to anything.',
             ],
             [
                 'q' => 'How long does the whole process take, from survey to handover?',
@@ -655,15 +655,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['q_name'])) {
             ],
             [
                 'q' => 'Why does the casing material matter?',
-                'a' => 'The casing prevents the borehole walls from collapsing and keeps surface contaminants out of your water. Steel casing is standard for deeper or harder rock applications. High-grade PVC is used in softer formations. Cutting corners on casing quality leads to borehole failure within a few years — we use rated materials and specify exactly what\'s being used in the written quote.',
+                'a' => 'The casing prevents the borehole walls from collapsing and keeps surface contaminants out of your water. Steel casing is standard for deeper or harder rock applications. High-grade PVC is used in softer formations. Cutting corners on casing quality leads to borehole failure within a few years. we use rated materials and specify exactly what\'s being used in the written quote.',
             ],
             [
                 'q' => 'How do I know which pump to choose?',
-                'a' => 'Pump selection depends on: borehole depth, test pump yield, static water level, distance to overhead tank, and your daily demand. We select the pump after test pumping results are observed — not before drilling. We will not overspecify to inflate the bill.',
+                'a' => 'Pump selection depends on: borehole depth, test pump yield, static water level, distance to overhead tank, and your daily demand. We select the pump after test pumping results are observed. not before drilling. We will not overspecify to inflate the bill.',
             ],
             [
                 'q' => 'Does the borehole need maintenance?',
-                'a' => 'Yes. Pumps have manufacturer-recommended service intervals (typically annual). Borehole flushing every 3–5 years helps maintain yield. If water quality changes — smell, colour, iron taste — a water quality test is the first step. We offer maintenance calls and can advise if your existing system needs attention.',
+                'a' => 'Yes. Pumps have manufacturer-recommended service intervals (typically annual). Borehole flushing every 3–5 years helps maintain yield. If water quality changes. smell, colour, iron taste. a water quality test is the first step. We offer maintenance calls and can advise if your existing system needs attention.',
             ],
             [
                 'q' => 'How does payment work?',

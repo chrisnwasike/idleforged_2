@@ -1,12 +1,12 @@
 <?php
-// includes/head.php — include after config.php is loaded
-$_title = $page_title ?? (BIZ_NAME . ' — ' . BIZ_TAGLINE);
+// includes/head.php. include after config.php is loaded
+$_title = $page_title ?? (BIZ_NAME . '. ' . BIZ_TAGLINE);
 $_base  = $base_path  ?? '';
 ?>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="<?= s(BIZ_NAME) ?> — <?= s(BIZ_TAGLINE) ?> Serving <?= s(PRIMARY_CITY) ?> and surrounding areas.">
-<meta property="og:title" content="<?= s(BIZ_NAME) ?> — Borehole Drilling in <?= s(PRIMARY_CITY) ?>">
+<meta name="description" content="<?= s(BIZ_NAME) ?>. <?= s(BIZ_TAGLINE) ?> Serving <?= s(PRIMARY_CITY) ?> and surrounding areas.">
+<meta property="og:title" content="<?= s(BIZ_NAME) ?>. Borehole Drilling in <?= s(PRIMARY_CITY) ?>">
 <meta property="og:description" content="<?= s(BIZ_TAGLINE) ?>">
 <title><?= s($_title) ?></title>
 

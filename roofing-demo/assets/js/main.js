@@ -1,5 +1,5 @@
 /* =====================================================
-   ProRoof Nigeria — main.js
+   ProRoof Nigeria. main.js
    ===================================================== */
 
 'use strict';
@@ -114,7 +114,7 @@
   });
 })();
 
-// ── Quote form — client-side validation + WA deeplink ────
+// ── Quote form. client-side validation + WA deeplink ────
 (function () {
   const form = document.getElementById('quoteForm');
   if (!form) return;

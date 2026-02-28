@@ -1,4 +1,4 @@
-# ProRoof Nigeria — Roofing Demo Template
+# ProRoof Nigeria. Roofing Demo Template
 
 ## Setup (2 minutes)
 
@@ -47,7 +47,7 @@ roofing-demo/
 
 ## Demo mode
 
-Set `ADMIN_DEMO_MODE = true` in config to show the "Demo — your branding replaces this in 48 hrs" banner.
+Set `ADMIN_DEMO_MODE = true` in config to show the "Demo. your branding replaces this in 48 hrs" banner.
 Set to `false` for live client sites.
 
 ## Going live

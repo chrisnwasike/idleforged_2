@@ -1,4 +1,4 @@
-# SunPower Energy — Solar Demo Template
+# SunPower Energy. Solar Demo Template
 
 ## Setup (2 minutes)
 
@@ -11,7 +11,7 @@ Edit **only** `config/config.php`. Everything is commented with examples.
 
 Key values to update:
 - `BIZ_NAME`, `BIZ_TAGLINE`, `BIZ_PHONE`, `BIZ_EMAIL`
-- `WA_NUMBER` — digits only, include country code (e.g. `2348012345678`)
+- `WA_NUMBER`. digits only, include country code (e.g. `2348012345678`)
 - `PRIMARY_CITY`, `$SERVICE_AREAS`
 - `$PACKAGES`, `$SERVICES`, `$REVIEWS`, `$PROOF_POINTS`, `$TRUST_BULLETS`
 - `WARRANTY_TEXT`, `AFTER_SALES_TEXT`
@@ -51,7 +51,7 @@ chown www-data:www-data storage/
 
 ## Demo mode
 
-`ADMIN_DEMO_MODE = true` → shows top banner "Demo Template — your branding replaces this in 48 hours"
+`ADMIN_DEMO_MODE = true` → shows top banner "Demo Template. your branding replaces this in 48 hours"
 `ADMIN_DEMO_MODE = false` → banner hidden, site looks fully live
 
 ## Replacing placeholder images

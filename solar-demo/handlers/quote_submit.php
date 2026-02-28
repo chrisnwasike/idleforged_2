@@ -99,7 +99,7 @@ $real_dir  = realpath($dir);
 $real_root = realpath(__DIR__ . '/..');
 if ($real_dir === false || ($real_root !== false && strpos($real_dir, $real_root) !== 0)) {
     error_log('Solar demo: suspicious storage path: ' . $storage);
-    // Still proceed — don't break UX
+    // Still proceed. don't break UX
 }
 
 $all = [];

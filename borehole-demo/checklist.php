@@ -7,7 +7,7 @@ if (!ENABLE_CHECKLIST) {
 }
 
 $base_path  = '';
-$page_title = CHECKLIST_TITLE . ' — ' . BIZ_NAME;
+$page_title = CHECKLIST_TITLE . '. ' . BIZ_NAME;
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -126,7 +126,7 @@ $page_title = CHECKLIST_TITLE . ' — ' . BIZ_NAME;
         <h1><?= s(CHECKLIST_TITLE) ?></h1>
         <p>
           Complete this checklist before your site survey.
-          Your driller will give a more accurate quote — and spot fewer surprises — if you can answer these questions in advance.
+          Your driller will give a more accurate quote. and spot fewer surprises. if you can answer these questions in advance.
         </p>
         <div class="d-flex gap-2 mt-3 flex-wrap no-print">
           <a href="#cta" class="btn btn-wa">
@@ -176,7 +176,7 @@ $page_title = CHECKLIST_TITLE . ' — ' . BIZ_NAME;
             Send your checklist answers on WhatsApp and we'll prepare before we even arrive on site.
           </p>
           <div class="d-flex justify-content-center gap-2 flex-wrap">
-            <a href="<?= wa_link('Hi ' . BIZ_NAME . ' — I\'ve completed your site readiness checklist and I\'m ready to discuss a borehole project.') ?>"
+            <a href="<?= wa_link('Hi ' . BIZ_NAME . '. I\'ve completed your site readiness checklist and I\'m ready to discuss a borehole project.') ?>"
                class="btn btn-wa btn-lg" target="_blank" rel="noopener">
               <?= _wa_icon(18) ?> Chat on WhatsApp
             </a>
