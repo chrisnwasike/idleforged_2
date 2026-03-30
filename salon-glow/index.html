@@ -1,0 +1,1412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--
+╔══════════════════════════════════════════════════════════════╗
+║              SALON LANDING PAGE - CONFIGURATION              ║
+║         Swap these values for each new salon client          ║
+╠══════════════════════════════════════════════════════════════╣
+║  SALON_NAME        →  "Glow Beauty Salon"                    ║
+║  TAGLINE           →  "Flawless Hair, Nails and Beauty Care" ║
+║  LOCATION_SHORT    →  "Lekki, Lagos"                         ║
+║  PHONE             →  "+234 800 000 0000"                    ║
+║  PHONE_RAW         →  "+2348000000000"                       ║
+║  WHATSAPP_LINK     →  "https://wa.me/2348000000000"          ║
+║  INSTAGRAM_HANDLE  →  "@glowbeautylagos"                     ║
+║  INSTAGRAM_URL     →  "https://instagram.com/glowbeautylagos"║
+║  ADDRESS_LINE1     →  "5 Admiralty Way"                      ║
+║  ADDRESS_LINE2     →  "Lekki Phase 1, Lagos"                 ║
+║  MAP_EMBED_URL     →  Replace the iframe src below           ║
+║  OPENING_HOURS     →  Mon–Sat: 8am – 8pm / Sun: 10am – 6pm  ║
+║  BRAND_COLOR_ROSE  →  #C8896A (warm rose-gold accent)        ║
+║  BRAND_COLOR_DARK  →  #1C1611 (rich espresso dark)           ║
+║  BRAND_COLOR_CREAM →  #FAF7F2 (warm off-white background)    ║
+╚══════════════════════════════════════════════════════════════╝
+-->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Glow Beauty Salon - Professional hair, nails and beauty services in Lekki, Lagos. Book easily on WhatsApp." />
+  <title>Glow Beauty Salon - Lekki, Lagos</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ─────────────────────────────────────────────
+       DESIGN TOKENS
+    ───────────────────────────────────────────── */
+    :root {
+      --rose:        #C8896A;
+      --rose-light:  #E8C4AD;
+      --rose-pale:   #F5E8DF;
+      --rose-dark:   #9E5E3E;
+      --espresso:    #1C1611;
+      --espresso-60: rgba(28,22,17,0.6);
+      --espresso-10: rgba(28,22,17,0.07);
+      --cream:       #FAF7F2;
+      --warm-white:  #FFFCF8;
+      --warm-mid:    #F0EAE1;
+      --text-main:   #2A221A;
+      --text-muted:  #7A6A5F;
+      --text-light:  #B8A899;
+
+      --ff-serif:  'Cormorant Garamond', Georgia, serif;
+      --ff-sans:   'DM Sans', system-ui, sans-serif;
+
+      --r-sm:   8px;
+      --r-md:   16px;
+      --r-lg:   24px;
+      --r-xl:   40px;
+      --r-pill: 999px;
+
+      --shadow-sm:  0 2px 8px rgba(28,22,17,0.08);
+      --shadow-md:  0 6px 24px rgba(28,22,17,0.10);
+      --shadow-lg:  0 16px 48px rgba(28,22,17,0.13);
+      --shadow-card: 0 2px 12px rgba(28,22,17,0.07), 0 8px 32px rgba(28,22,17,0.06);
+
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --t-fast:   0.18s;
+      --t-mid:    0.32s;
+    }
+
+    /* ─────────────────────────────────────────────
+       RESET & BASE
+    ───────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: var(--ff-sans);
+      background: var(--cream);
+      color: var(--text-main);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    /* ─────────────────────────────────────────────
+       TYPOGRAPHY
+    ───────────────────────────────────────────── */
+    .t-display {
+      font-family: var(--ff-serif);
+      font-size: clamp(2.6rem, 8vw, 5rem);
+      font-weight: 500;
+      line-height: 1.08;
+      letter-spacing: -0.01em;
+    }
+    .t-heading {
+      font-family: var(--ff-serif);
+      font-size: clamp(1.9rem, 5vw, 3rem);
+      font-weight: 500;
+      line-height: 1.15;
+    }
+    .t-subheading {
+      font-family: var(--ff-serif);
+      font-size: clamp(1.3rem, 3vw, 1.7rem);
+      font-weight: 400;
+      font-style: italic;
+    }
+    .t-body {
+      font-family: var(--ff-sans);
+      font-size: clamp(0.9rem, 2.2vw, 1rem);
+      line-height: 1.7;
+      color: var(--text-muted);
+    }
+    .t-label {
+      font-family: var(--ff-sans);
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    /* ─────────────────────────────────────────────
+       LAYOUT
+    ───────────────────────────────────────────── */
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    section { position: relative; }
+
+    /* ─────────────────────────────────────────────
+       BUTTONS
+    ───────────────────────────────────────────── */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--ff-sans);
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      border-radius: var(--r-pill);
+      cursor: pointer;
+      transition: transform var(--t-fast) var(--ease-out),
+                  box-shadow var(--t-fast) var(--ease-out),
+                  background var(--t-fast);
+      border: none;
+      text-align: center;
+      white-space: nowrap;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .btn:active { transform: scale(0.97); }
+
+    .btn-wa {
+      background: #25D366;
+      color: #fff;
+      padding: 14px 26px;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.30);
+    }
+    .btn-wa:hover { background: #1fb858; box-shadow: 0 6px 28px rgba(37,211,102,0.40); transform: translateY(-1px); }
+
+    .btn-call {
+      background: var(--warm-white);
+      color: var(--espresso);
+      border: 1.5px solid var(--rose-light);
+      padding: 13px 24px;
+    }
+    .btn-call:hover { background: var(--rose-pale); border-color: var(--rose); transform: translateY(-1px); }
+
+    .btn-rose {
+      background: var(--rose);
+      color: #fff;
+      padding: 14px 28px;
+      box-shadow: 0 4px 20px rgba(200,137,106,0.35);
+    }
+    .btn-rose:hover { background: var(--rose-dark); box-shadow: 0 6px 28px rgba(200,137,106,0.45); transform: translateY(-1px); }
+
+    .btn-lg {
+      font-size: 1rem;
+      padding: 16px 32px;
+    }
+
+    /* ─────────────────────────────────────────────
+       SVG ICONS INLINE
+    ───────────────────────────────────────────── */
+    .icon { width: 18px; height: 18px; flex-shrink: 0; fill: currentColor; }
+    .icon-sm { width: 14px; height: 14px; }
+
+    /* ─────────────────────────────────────────────
+       STICKY HEADER
+    ───────────────────────────────────────────── */
+    #site-header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      background: rgba(250,247,242,0.90);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(200,137,106,0.12);
+      transition: box-shadow var(--t-mid);
+    }
+    #site-header.scrolled { box-shadow: var(--shadow-md); }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 60px;
+      gap: 12px;
+    }
+    .header-brand { display: flex; flex-direction: column; gap: 1px; }
+    .header-brand-name {
+      font-family: var(--ff-serif);
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--espresso);
+      line-height: 1;
+    }
+    .header-brand-loc {
+      font-size: 0.65rem;
+      font-weight: 500;
+      color: var(--rose);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .header-actions { display: flex; align-items: center; gap: 8px; }
+    .header-actions .btn { padding: 10px 16px; font-size: 0.8rem; }
+    .header-actions .btn .icon { width: 15px; height: 15px; }
+
+    /* ─────────────────────────────────────────────
+       HERO
+    ───────────────────────────────────────────── */
+    #hero {
+      padding-top: 60px;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      background: var(--warm-white);
+    }
+    .hero-body {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+    .hero-content {
+      padding: 52px 20px 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      max-width: 640px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--rose-pale);
+      border: 1px solid var(--rose-light);
+      color: var(--rose-dark);
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: var(--r-pill);
+      margin-bottom: 20px;
+    }
+    .hero-eyebrow::before {
+      content: '';
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: #22c55e;
+      flex-shrink: 0;
+    }
+    .hero-title { margin-bottom: 18px; }
+    .hero-title em {
+      font-style: italic;
+      color: var(--rose);
+    }
+    .hero-sub {
+      font-size: 1rem;
+      line-height: 1.65;
+      color: var(--text-muted);
+      margin-bottom: 32px;
+      max-width: 480px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      margin-bottom: 28px;
+    }
+    .hero-ctas .btn { min-width: 180px; }
+    .hero-proof {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-muted);
+      font-size: 0.8rem;
+    }
+    .hero-proof-stars { color: #F59E0B; letter-spacing: 1px; }
+
+    .hero-visuals {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      grid-template-rows: 200px 140px;
+      gap: 8px;
+      padding: 0 20px 32px;
+      max-width: 640px;
+      margin: 0 auto;
+      width: 100%;
+    }
+    .hero-img {
+      border-radius: var(--r-md);
+      overflow: hidden;
+      background: var(--warm-mid);
+      position: relative;
+    }
+    .hero-img-main { grid-row: 1 / 3; }
+    .hero-img-label {
+      position: absolute;
+      bottom: 8px; left: 8px;
+      background: rgba(28,22,17,0.65);
+      backdrop-filter: blur(6px);
+      color: #fff;
+      font-size: 0.62rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: var(--r-pill);
+    }
+    /* Hero images fill their containers */
+    .hero-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    /* ─────────────────────────────────────────────
+       TRUST STRIP
+    ───────────────────────────────────────────── */
+    #trust-strip {
+      background: var(--espresso);
+      padding: 22px 20px;
+      overflow-x: auto;
+    }
+    .trust-strip-inner {
+      display: flex;
+      gap: 0;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 4px 0;
+    }
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 20px;
+      color: var(--rose-light);
+      border-right: 1px solid rgba(255,255,255,0.08);
+      white-space: nowrap;
+    }
+    .trust-item:last-child { border-right: none; }
+    .trust-item-icon {
+      width: 28px; height: 28px;
+      background: rgba(200,137,106,0.18);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .trust-item-icon svg { width: 13px; height: 13px; fill: var(--rose); }
+    .trust-item-text { font-size: 0.78rem; font-weight: 500; color: rgba(255,255,255,0.82); }
+
+    /* ─────────────────────────────────────────────
+       SECTION LABEL + HEADING PATTERN
+    ───────────────────────────────────────────── */
+    .section-header { text-align: center; margin-bottom: 48px; }
+    .section-label {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--rose);
+      margin-bottom: 10px;
+    }
+    .section-header .t-heading { margin-bottom: 12px; }
+    .section-header .t-body { max-width: 500px; margin: 0 auto; }
+
+    /* ─────────────────────────────────────────────
+       SERVICES
+    ───────────────────────────────────────────── */
+    #services {
+      padding: 80px 0;
+      background: var(--cream);
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 16px;
+    }
+    .service-card {
+      background: var(--warm-white);
+      border: 1px solid rgba(200,137,106,0.14);
+      border-radius: var(--r-lg);
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-shadow: var(--shadow-card);
+      transition: transform var(--t-mid) var(--ease-out),
+                  box-shadow var(--t-mid) var(--ease-out),
+                  border-color var(--t-mid);
+    }
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--rose-light);
+    }
+    .service-icon {
+      width: 44px; height: 44px;
+      background: var(--rose-pale);
+      border-radius: var(--r-md);
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 4px;
+    }
+    .service-icon svg { width: 20px; height: 20px; fill: var(--rose); }
+    .service-name {
+      font-family: var(--ff-serif);
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--espresso);
+      line-height: 1.3;
+    }
+    .service-desc {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+    .service-cta {
+      margin-top: 6px;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      color: var(--rose);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+    .service-cta svg { width: 12px; height: 12px; fill: currentColor; transition: transform var(--t-fast); }
+    .service-card:hover .service-cta svg { transform: translateX(3px); }
+
+    /* ─────────────────────────────────────────────
+       WHY US
+    ───────────────────────────────────────────── */
+    #why-us {
+      padding: 80px 0;
+      background: var(--warm-white);
+    }
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .why-card {
+      background: var(--cream);
+      border-radius: var(--r-lg);
+      padding: 24px 20px;
+      border: 1px solid var(--warm-mid);
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+    .why-num {
+      font-family: var(--ff-serif);
+      font-size: 2rem;
+      font-weight: 500;
+      color: var(--rose-light);
+      line-height: 1;
+      flex-shrink: 0;
+      width: 32px;
+    }
+    .why-text h3 {
+      font-family: var(--ff-serif);
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+      color: var(--espresso);
+    }
+    .why-text p { font-size: 0.82rem; color: var(--text-muted); line-height: 1.55; }
+
+    /* ─────────────────────────────────────────────
+       GALLERY
+    ───────────────────────────────────────────── */
+    #gallery {
+      padding: 80px 0;
+      background: var(--cream);
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: 220px 180px;
+      gap: 10px;
+    }
+    .gallery-item {
+      border-radius: var(--r-md);
+      overflow: hidden;
+      position: relative;
+      background: var(--warm-mid);
+    }
+    .gallery-item:first-child {
+      grid-column: 1 / 2;
+      grid-row: 1 / 3;
+    }
+    .gallery-item:nth-child(2) { grid-column: 2 / 3; }
+    .gallery-item:nth-child(3) { grid-column: 3 / 4; }
+    .gallery-item:nth-child(4) { grid-column: 2 / 4; }
+
+    .gallery-overlay {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      background: linear-gradient(transparent, rgba(28,22,17,0.65));
+      padding: 18px 14px 12px;
+      opacity: 0;
+      transition: opacity var(--t-mid);
+    }
+    .gallery-item:hover .gallery-overlay { opacity: 1; }
+    .gallery-overlay span {
+      color: #fff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    /* Gallery images fill their containers */
+    .gallery-item img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    /* ─────────────────────────────────────────────
+       TESTIMONIALS
+    ───────────────────────────────────────────── */
+    #testimonials {
+      padding: 80px 0;
+      background: var(--espresso);
+    }
+    #testimonials .section-label { color: var(--rose-light); }
+    #testimonials .t-heading { color: var(--warm-white); }
+    #testimonials .t-body { color: rgba(255,255,255,0.55); }
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 16px;
+    }
+    .testi-card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.09);
+      border-radius: var(--r-lg);
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .testi-stars { color: #F59E0B; font-size: 0.9rem; letter-spacing: 2px; }
+    .testi-quote {
+      font-family: var(--ff-serif);
+      font-size: 1.02rem;
+      font-style: italic;
+      color: rgba(255,255,255,0.88);
+      line-height: 1.6;
+    }
+    .testi-author { display: flex; align-items: center; gap: 10px; margin-top: auto; }
+    .testi-avatar {
+      width: 36px; height: 36px;
+      border-radius: 50%;
+      background: var(--rose);
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--ff-serif);
+      font-size: 1rem;
+      font-weight: 600;
+      color: #fff;
+      flex-shrink: 0;
+    }
+    .testi-name { font-size: 0.82rem; font-weight: 600; color: rgba(255,255,255,0.82); }
+    .testi-meta { font-size: 0.72rem; color: rgba(255,255,255,0.4); }
+
+    /* ─────────────────────────────────────────────
+       BOOKING STEPS
+    ───────────────────────────────────────────── */
+    #booking-steps {
+      padding: 80px 0;
+      background: var(--rose-pale);
+    }
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      position: relative;
+    }
+    .steps-grid::before {
+      content: '';
+      position: absolute;
+      top: 28px; left: calc(16.66% + 8px); right: calc(16.66% + 8px);
+      height: 1px;
+      background: linear-gradient(90deg, var(--rose-light), var(--rose-light));
+      border-top: 1px dashed var(--rose-light);
+      pointer-events: none;
+    }
+    .step-item { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+    .step-num {
+      width: 56px; height: 56px;
+      border-radius: 50%;
+      background: var(--warm-white);
+      border: 2px solid var(--rose-light);
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--ff-serif);
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: var(--rose);
+      box-shadow: 0 4px 16px rgba(200,137,106,0.2);
+      position: relative;
+      z-index: 1;
+    }
+    .step-title { font-family: var(--ff-serif); font-size: 1.05rem; font-weight: 600; color: var(--espresso); }
+    .step-desc { font-size: 0.82rem; color: var(--text-muted); line-height: 1.55; max-width: 200px; }
+
+    /* ─────────────────────────────────────────────
+       LOCATION
+    ───────────────────────────────────────────── */
+    #location {
+      padding: 80px 0;
+      background: var(--warm-white);
+    }
+    .location-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+    .location-info { display: flex; flex-direction: column; gap: 24px; }
+    .info-block h3 {
+      font-family: var(--ff-sans);
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--rose);
+      margin-bottom: 6px;
+    }
+    .info-block p, .info-block a {
+      font-size: 0.9rem;
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+    .info-block a { color: var(--rose); text-decoration: underline; text-underline-offset: 3px; }
+    .info-block a:hover { color: var(--rose-dark); }
+    .hours-table { display: flex; flex-direction: column; gap: 4px; }
+    .hours-row { display: flex; justify-content: space-between; font-size: 0.84rem; padding: 6px 0; border-bottom: 1px solid var(--warm-mid); }
+    .hours-row:last-child { border-bottom: none; }
+    .hours-day { color: var(--text-muted); font-weight: 500; }
+    .hours-time { color: var(--text-main); font-weight: 600; }
+    .location-social {
+      display: flex; gap: 10px;
+    }
+    .social-link {
+      display: flex; align-items: center; gap: 6px;
+      background: var(--rose-pale);
+      border: 1px solid var(--rose-light);
+      color: var(--rose-dark);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: var(--r-pill);
+      transition: background var(--t-fast), transform var(--t-fast);
+    }
+    .social-link:hover { background: var(--rose); color: #fff; transform: translateY(-1px); }
+    .social-link svg { width: 14px; height: 14px; fill: currentColor; }
+
+    .map-container {
+      border-radius: var(--r-lg);
+      overflow: hidden;
+      background: var(--warm-mid);
+      height: 340px;
+      box-shadow: var(--shadow-card);
+      border: 1px solid rgba(200,137,106,0.15);
+      position: relative;
+    }
+    .map-container iframe {
+      width: 100%; height: 100%;
+      border: none;
+    }
+    .map-placeholder {
+      width: 100%; height: 100%;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 10px;
+      background: linear-gradient(135deg, var(--warm-mid), var(--rose-pale));
+    }
+    .map-placeholder svg { width: 40px; height: 40px; fill: var(--rose); opacity: 0.7; }
+    .map-placeholder p { font-size: 0.82rem; color: var(--text-muted); text-align: center; line-height: 1.5; }
+    .map-placeholder a {
+      font-size: 0.82rem; font-weight: 600; color: var(--rose);
+      text-decoration: underline; text-underline-offset: 3px;
+    }
+
+    /* ─────────────────────────────────────────────
+       FINAL CTA
+    ───────────────────────────────────────────── */
+    #final-cta {
+      padding: 80px 20px;
+      background: linear-gradient(150deg, var(--espresso) 0%, #2E1E12 100%);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    #final-cta::before {
+      content: '';
+      position: absolute;
+      top: -80px; right: -80px;
+      width: 320px; height: 320px;
+      background: radial-gradient(circle, rgba(200,137,106,0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    #final-cta::after {
+      content: '';
+      position: absolute;
+      bottom: -60px; left: -60px;
+      width: 240px; height: 240px;
+      background: radial-gradient(circle, rgba(200,137,106,0.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .final-cta-inner {
+      position: relative; z-index: 1;
+      max-width: 600px; margin: 0 auto;
+      display: flex; flex-direction: column; align-items: center; gap: 16px;
+    }
+    #final-cta .t-heading { color: var(--warm-white); }
+    #final-cta .t-subheading { color: var(--rose-light); margin-bottom: 4px; }
+    #final-cta .t-body { color: rgba(255,255,255,0.55); }
+    .final-ctas { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 8px; }
+
+    /* ─────────────────────────────────────────────
+       FOOTER
+    ───────────────────────────────────────────── */
+    footer {
+      background: var(--espresso);
+      border-top: 1px solid rgba(255,255,255,0.06);
+      padding: 24px 20px;
+      text-align: center;
+    }
+    footer p {
+      font-size: 0.75rem;
+      color: rgba(255,255,255,0.3);
+      line-height: 1.6;
+    }
+    footer a { color: var(--rose-light); }
+
+    /* ─────────────────────────────────────────────
+       FLOATING WHATSAPP
+    ───────────────────────────────────────────── */
+    #float-wa {
+      position: fixed;
+      bottom: 88px; right: 20px;
+      z-index: 200;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 8px;
+    }
+    .float-wa-bubble {
+      background: var(--warm-white);
+      border: 1px solid var(--rose-light);
+      border-radius: var(--r-md) var(--r-md) 0 var(--r-md);
+      padding: 8px 14px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--espresso);
+      box-shadow: var(--shadow-md);
+      white-space: nowrap;
+      opacity: 0;
+      transform: translateY(8px) scale(0.95);
+      transition: opacity 0.3s, transform 0.3s;
+      pointer-events: none;
+    }
+    #float-wa:hover .float-wa-bubble,
+    .float-wa-bubble.show { opacity: 1; transform: translateY(0) scale(1); pointer-events: auto; }
+    .float-wa-btn {
+      width: 56px; height: 56px;
+      border-radius: 50%;
+      background: #25D366;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.4), 0 0 0 0 rgba(37,211,102,0.4);
+      animation: wa-pulse 2.5s infinite;
+      cursor: pointer;
+      transition: transform var(--t-fast);
+    }
+    .float-wa-btn:hover { transform: scale(1.08); }
+    .float-wa-btn svg { width: 26px; height: 26px; fill: #fff; }
+    @keyframes wa-pulse {
+      0%   { box-shadow: 0 4px 20px rgba(37,211,102,0.4), 0 0 0 0 rgba(37,211,102,0.3); }
+      70%  { box-shadow: 0 4px 20px rgba(37,211,102,0.4), 0 0 0 12px rgba(37,211,102,0); }
+      100% { box-shadow: 0 4px 20px rgba(37,211,102,0.4), 0 0 0 0 rgba(37,211,102,0); }
+    }
+
+    /* ─────────────────────────────────────────────
+       STICKY MOBILE BAR
+    ───────────────────────────────────────────── */
+    #mobile-bar {
+      display: none;
+      position: fixed;
+      bottom: 0; left: 0; right: 0;
+      z-index: 150;
+      background: var(--warm-white);
+      border-top: 1px solid var(--warm-mid);
+      padding: 10px 16px;
+      gap: 10px;
+      box-shadow: 0 -4px 20px rgba(28,22,17,0.1);
+    }
+    #mobile-bar .btn {
+      flex: 1;
+      justify-content: center;
+      padding: 13px 12px;
+      font-size: 0.82rem;
+    }
+
+    /* ─────────────────────────────────────────────
+       SCROLL REVEAL
+    ───────────────────────────────────────────── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.55s var(--ease-out), transform 0.55s var(--ease-out);
+    }
+    .reveal.in-view { opacity: 1; transform: translateY(0); }
+    .reveal-delay-1 { transition-delay: 0.08s; }
+    .reveal-delay-2 { transition-delay: 0.16s; }
+    .reveal-delay-3 { transition-delay: 0.24s; }
+    .reveal-delay-4 { transition-delay: 0.32s; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+    }
+
+    /* ─────────────────────────────────────────────
+       RESPONSIVE
+    ───────────────────────────────────────────── */
+    @media (min-width: 640px) {
+      .hero-body { grid-template-columns: 1fr 1fr; align-items: center; min-height: calc(100svh - 60px); }
+      .hero-content { text-align: left; max-width: none; }
+      .hero-ctas { justify-content: flex-start; }
+      .hero-proof { justify-content: flex-start; }
+      .hero-eyebrow { align-self: flex-start; }
+      .hero-visuals { padding: 52px 32px 52px 0; grid-template-rows: 240px 160px; max-width: none; }
+      .steps-grid::before { display: block; }
+    }
+
+    @media (max-width: 639px) {
+      #mobile-bar { display: flex; }
+      #float-wa { bottom: 90px; }
+      .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 160px 160px 120px;
+      }
+      .gallery-item:first-child { grid-column: 1 / 3; grid-row: 1; }
+      .gallery-item:nth-child(2) { grid-column: 1; grid-row: 2; }
+      .gallery-item:nth-child(3) { grid-column: 2; grid-row: 2; }
+      .gallery-item:nth-child(4) { grid-column: 1 / 3; grid-row: 3; }
+      .location-grid { grid-template-columns: 1fr; }
+      .steps-grid { grid-template-columns: 1fr; gap: 12px; }
+      .steps-grid::before { display: none; }
+      .why-grid { grid-template-columns: 1fr; }
+      .hero-visuals { grid-template-columns: 2fr 1fr; grid-template-rows: 170px 120px; }
+    }
+
+    @media (min-width: 900px) {
+      .hero-content { padding: 60px 48px 60px 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ── STICKY HEADER ───────────────────────────────── -->
+  <header id="site-header" role="banner">
+    <div class="container">
+      <div class="header-inner">
+
+        <a href="#hero" class="header-brand" aria-label="Glow Beauty Salon - Home">
+          <span class="header-brand-name">Glow Beauty</span>
+          <span class="header-brand-loc">📍 Lekki, Lagos</span>
+        </a>
+
+        <nav class="header-actions" aria-label="Quick contact">
+          <a href="tel:+2348000000000" class="btn btn-call" aria-label="Call Glow Beauty Salon">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            Call Now
+          </a>
+          <a href="https://wa.me/2348000000000" target="_blank" rel="noopener" class="btn btn-wa" aria-label="Chat with Glow Beauty Salon on WhatsApp">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp
+          </a>
+        </nav>
+
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ── HERO ──────────────────────────────────────── -->
+    <section id="hero" aria-label="Welcome to Glow Beauty Salon">
+      <div class="container">
+        <div class="hero-body">
+
+          <div class="hero-content">
+            <div class="hero-eyebrow">Now Booking - Lekki, Lagos</div>
+            <h1 class="t-display hero-title">
+              Look <em>Flawless.</em><br>
+              Book in<br>Seconds.
+            </h1>
+            <p class="hero-sub">
+              Wigs, braids, nails, lashes and bridal beauty - done right, by professionals who care. Walk in looking good. Walk out looking <em>exceptional.</em>
+            </p>
+            <div class="hero-ctas">
+              <a href="https://wa.me/2348000000000" target="_blank" rel="noopener" class="btn btn-wa btn-lg">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                Book on WhatsApp
+              </a>
+              <a href="tel:+2348000000000" class="btn btn-call btn-lg">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                Call Now
+              </a>
+            </div>
+            <div class="hero-proof">
+              <span class="hero-proof-stars">★★★★★</span>
+              <span>Trusted by clients in Lekki for wigs, braids, nails &amp; beauty</span>
+            </div>
+          </div>
+
+          <div class="hero-visuals" aria-hidden="true">
+            <div class="hero-img hero-img-main">
+              <img src="hero-main.png" alt="Professional stylist working at Glow Beauty Salon, Lekki Lagos" loading="eager" />
+              <div class="hero-img-label">Professional Stylists</div>
+            </div>
+            <div class="hero-img">
+              <img src="hero-wig.png" alt="Frontal wig installation result at Glow Beauty Salon" loading="eager" />
+            </div>
+            <div class="hero-img">
+              <img src="hero-nails.png" alt="Nail art and manicure result at Glow Beauty Salon" loading="eager" />
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── TRUST STRIP ───────────────────────────────── -->
+    <div id="trust-strip" role="list" aria-label="Key benefits">
+      <div class="trust-strip-inner">
+        <div class="trust-item" role="listitem">
+          <div class="trust-item-icon">
+            <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </div>
+          <span class="trust-item-text">Easy WhatsApp Booking</span>
+        </div>
+        <div class="trust-item" role="listitem">
+          <div class="trust-item-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+          </div>
+          <span class="trust-item-text">Professional Stylists</span>
+        </div>
+        <div class="trust-item" role="listitem">
+          <div class="trust-item-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          </div>
+          <span class="trust-item-text">Lekki, Lagos</span>
+        </div>
+        <div class="trust-item" role="listitem">
+          <div class="trust-item-icon">
+            <svg viewBox="0 0 24 24"><path d="M17 12h-5v5h5v-5zM16 1v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2h-1V1h-2zm3 18H5V8h14v11z"/></svg>
+          </div>
+          <span class="trust-item-text">Bridal &amp; Everyday Beauty</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── SERVICES ──────────────────────────────────── -->
+    <section id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">What We Do</span>
+          <h2 id="services-heading" class="t-heading">Beauty Services<br><em style="font-style:italic;color:var(--rose);">You'll Love</em></h2>
+          <p class="t-body">From everyday glam to bridal perfection - we've got every service you need, done with care and finished to impress.</p>
+        </div>
+
+        <div class="services-grid">
+
+          <article class="service-card reveal reveal-delay-1">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/></svg>
+            </div>
+            <h3 class="service-name">Frontal Wig Installation</h3>
+            <p class="service-desc">Clean, natural-looking installs that lay flat and last. Whether it's a lace front or full wig - we make it look like it grew from your scalp.</p>
+            <a href="https://wa.me/2348000000000" target="_blank" rel="noopener" class="service-cta">
+              Ask on WhatsApp
+              <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+            </a>
+          </article>
+
+          <article class="service-card reveal reveal-delay-2">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24"><path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9c0-.46-.04-.92-.1-1.36-.98 1.37-2.58 2.26-4.4 2.26-2.98 0-5.4-2.42-5.4-5.4 0-1.81.89-3.42 2.26-4.4-.44-.06-.9-.1-1.36-.1z"/></svg>
+            </div>
+            <h3 class="service-name">Braiding &amp; Cornrows</h3>
+            <p class="service-desc">Neat, tight, and long-lasting. Box braids, knotless braids, cornrows - done with patience and precision every time.</p>
+            <a href="https://wa.me/2348000000000" target="_blank" rel="noopener" class="service-cta">
+              Ask on WhatsApp
+              <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+            </a>
+          </article>
+
+          <article class="service-card reveal reveal-delay-3">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <h3 class="service-name">Revamp &amp; Wig Styling</h3>
+            <p class="service-desc">Bring your old wig back to life. We wash, detangle, style and restore - so it looks and feels brand new again.</p>
+            <a href="https://wa.me/2348000000000" target="_blank" rel="noopener" class="service-cta">
+              Ask on WhatsApp
+              <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+            </a>
+          </article>
+
+          <article class="service-card reveal reveal-delay-1">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24"><path d="M14.5 10.5c1.93 0 3.5-1.57 3.5-3.5S16.43 3.5 14.5 3.5 11 5.07 11 7s1.57 3.5 3.5 3.5zM8.5 6.5C8.5 4.57 6.93 3 5 3S1.5 4.57 1.5 6.5 3.07 10 5 10s3.5-1.57 3.5-3.5zm0 7.5C6.57 14 5 15.57 5 17.5S6.57 21 8.5 21s3.5-1.57 3.5-3.5S10.43 14 8.5 14zm10 0C16.57 14 15 15.57 15 17.5S16.57 21 18.5 21s3.5-1.57 3.5-3.5S20.43 14 18.5 14z"/></svg>
+            </div>
+            <h3 class="service-name">Nails &amp; Pedicure</h3>
+            <p class="service-desc">Gel manicures, acrylics, nail art, and full pedicure sessions. Clean tools, clean finish - every single time.</p>
+            <a href="https://wa.me/2348000000000" target="_blank" rel="noopener" class="service-cta">
+              Ask on WhatsApp
+              <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+            </a>
+          </article>
+
+          <article class="service-card reveal reveal-delay-2">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24"><path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/></svg>
+            </div>
+            <h3 class="service-name">Lash Extension</h3>
+            <p class="service-desc">Natural or dramatic - we apply every lash with care. Wake up looking polished without lifting a mascara wand.</p>
+            <a href="https://wa.me/2348000000000" target="_blank" rel="noopener" class="service-cta">
+              Ask on WhatsApp
+              <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+            </a>
+          </article>
+
+          <article class="service-card reveal reveal-delay-3">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+            </div>
+            <h3 class="service-name">Bridal Beauty Preparation</h3>
+            <p class="service-desc">Your wedding day deserves our very best. We handle your full glam - hair, nails, lashes - so you walk in looking exactly like the bride you imagined.</p>
+            <a href="https://wa.me/2348000000000" target="_blank" rel="noopener" class="service-cta">
+              Ask on WhatsApp
+              <svg viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── WHY US ─────────────────────────────────────── -->
+    <section id="why-us" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Why Clients Choose Us</span>
+          <h2 id="why-heading" class="t-heading">More Than a Salon.<br><em style="font-style:italic;color:var(--rose);">An Experience.</em></h2>
+          <p class="t-body">We're not just here to do your hair. We're here to make you feel seen, taken care of, and completely confident when you leave.</p>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-card reveal reveal-delay-1">
+            <div class="why-num">01</div>
+            <div class="why-text">
+              <h3>Experienced, Skilled Stylists</h3>
+              <p>Our team has years of hands-on experience across every service we offer - no experimenting on your hair.</p>
+            </div>
+          </div>
+          <div class="why-card reveal reveal-delay-2">
+            <div class="why-num">02</div>
+            <div class="why-text">
+              <h3>Clean, Comfortable Space</h3>
+              <p>We maintain a hygienic, relaxing environment where you can sit back and enjoy the process.</p>
+            </div>
+          </div>
+          <div class="why-card reveal reveal-delay-3">
+            <div class="why-num">03</div>
+            <div class="why-text">
+              <h3>We Respond Fast on WhatsApp</h3>
+              <p>No waiting hours for a reply. Message us and we'll confirm your appointment quickly - because your time matters.</p>
+            </div>
+          </div>
+          <div class="why-card reveal reveal-delay-4">
+            <div class="why-num">04</div>
+            <div class="why-text">
+              <h3>Attention to Detail, Always</h3>
+              <p>Whether it's your edges, your nail art, or your lash placement - we don't rush, and we don't cut corners.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── GALLERY ───────────────────────────────────── -->
+    <section id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Our Work</span>
+          <h2 id="gallery-heading" class="t-heading">Beauty That<br><em style="font-style:italic;color:var(--rose);">Speaks for Itself</em></h2>
+          <p class="t-body">A glimpse of what we do every day at Glow. Add your salon photos here to show clients exactly what to expect.</p>
+        </div>
+
+        <div class="gallery-grid reveal">
+          <div class="gallery-item">
+            <img src="gallery-wig.png" alt="Frontal wig installation - Glow Beauty Salon" loading="lazy" />
+            <div class="gallery-overlay"><span>Frontal Installs</span></div>
+          </div>
+          <div class="gallery-item">
+            <img src="gallery-braids.png" alt="Box braids and cornrows - Glow Beauty Salon" loading="lazy" />
+            <div class="gallery-overlay"><span>Braiding &amp; Cornrows</span></div>
+          </div>
+          <div class="gallery-item">
+            <img src="gallery-nails.png" alt="Gel nails and nail art - Glow Beauty Salon" loading="lazy" />
+            <div class="gallery-overlay"><span>Nails &amp; Pedicure</span></div>
+          </div>
+          <div class="gallery-item">
+            <img src="gallery-bridal.png" alt="Bridal beauty preparation - Glow Beauty Salon" loading="lazy" />
+            <div class="gallery-overlay"><span>Lashes &amp; Bridal Prep</span></div>
+          </div>
+          <!-- Hidden 5th item kept for desktop layouts -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ── TESTIMONIALS ──────────────────────────────── -->
+    <section id="testimonials" aria-labelledby="testi-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Client Reviews</span>
+          <h2 id="testi-heading" class="t-heading">What Our Clients Say</h2>
+          <p class="t-body" style="color:rgba(255,255,255,0.5)">Real clients. Real results. This is what we hear every week.</p>
+        </div>
+        <div class="testimonials-grid">
+
+          <div class="testi-card reveal reveal-delay-1">
+            <div class="testi-stars">★★★★★</div>
+            <blockquote class="testi-quote">
+              "I came in for a frontal install and honestly left feeling like a different woman. It looked so natural - my colleagues kept asking if I grew my hair. I'm not going anywhere else."
+            </blockquote>
+            <div class="testi-author">
+              <div class="testi-avatar">A</div>
+              <div>
+                <div class="testi-name">Adaeze O.</div>
+                <div class="testi-meta">Wig Installation Client</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card reveal reveal-delay-2">
+            <div class="testi-stars">★★★★★</div>
+            <blockquote class="testi-quote">
+              "Booked on WhatsApp and they replied in minutes. Got my nails done same day - the nail art was exactly what I described. Very clean place, very professional. 10/10."
+            </blockquote>
+            <div class="testi-author">
+              <div class="testi-avatar">F</div>
+              <div>
+                <div class="testi-name">Fatimah K.</div>
+                <div class="testi-meta">Nails &amp; Pedicure Client</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testi-card reveal reveal-delay-3">
+            <div class="testi-stars">★★★★★</div>
+            <blockquote class="testi-quote">
+              "They did my full bridal prep - hair, lashes, nails. I was so nervous but the team made me feel calm the whole time. On my wedding day I looked and felt amazing. Thank you Glow!"
+            </blockquote>
+            <div class="testi-author">
+              <div class="testi-avatar">C</div>
+              <div>
+                <div class="testi-name">Chisom N.</div>
+                <div class="testi-meta">Bridal Beauty Client</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── BOOKING STEPS ──────────────────────────────── -->
+    <section id="booking-steps" aria-labelledby="steps-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">How to Book</span>
+          <h2 id="steps-heading" class="t-heading">3 Easy Steps<br>to Looking <em style="font-style:italic;color:var(--rose);">Amazing</em></h2>
+          <p class="t-body">No complicated forms. No long wait times. Just a WhatsApp message and you're on your way.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-item reveal reveal-delay-1">
+            <div class="step-num">1</div>
+            <div class="step-title">Message Us on WhatsApp</div>
+            <p class="step-desc">Tell us which service you want and when you'd like to come in. We're easy to reach and quick to respond.</p>
+          </div>
+          <div class="step-item reveal reveal-delay-2">
+            <div class="step-num">2</div>
+            <div class="step-title">Confirm Your Appointment</div>
+            <p class="step-desc">We'll agree on the date, time and price. No surprises. No vague quotes.</p>
+          </div>
+          <div class="step-item reveal reveal-delay-3">
+            <div class="step-num">3</div>
+            <div class="step-title">Visit &amp; Get Served</div>
+            <p class="step-desc">Come in, relax, and leave looking exactly how you wanted. It's that simple.</p>
+          </div>
+        </div>
+
+        <div style="text-align:center;margin-top:40px;" class="reveal">
+          <a href="https://wa.me/2348000000000" target="_blank" rel="noopener" class="btn btn-wa btn-lg">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Start Booking Now
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── LOCATION ──────────────────────────────────── -->
+    <section id="location" aria-labelledby="location-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Find Us</span>
+          <h2 id="location-heading" class="t-heading">We're Right<br>Here in <em style="font-style:italic;color:var(--rose);">Lekki</em></h2>
+        </div>
+
+        <div class="location-grid">
+          <div class="location-info reveal">
+
+            <div class="info-block">
+              <h3>Address</h3>
+              <p>5 Admiralty Way<br>Lekki Phase 1, Lagos</p>
+            </div>
+
+            <div class="info-block">
+              <h3>Phone &amp; WhatsApp</h3>
+              <p>
+                <a href="tel:+2348000000000">+234 800 000 0000</a><br>
+                <a href="https://wa.me/2348000000000" target="_blank" rel="noopener">Chat on WhatsApp →</a>
+              </p>
+            </div>
+
+            <div class="info-block">
+              <h3>Opening Hours</h3>
+              <div class="hours-table">
+                <div class="hours-row"><span class="hours-day">Monday – Friday</span><span class="hours-time">8:00am – 8:00pm</span></div>
+                <div class="hours-row"><span class="hours-day">Saturday</span><span class="hours-time">8:00am – 8:00pm</span></div>
+                <div class="hours-row"><span class="hours-day">Sunday</span><span class="hours-time">10:00am – 6:00pm</span></div>
+              </div>
+            </div>
+
+            <div class="info-block">
+              <h3>Follow Us</h3>
+              <div class="location-social">
+                <a href="https://instagram.com/glowbeautylagos" target="_blank" rel="noopener" class="social-link" aria-label="Follow on Instagram">
+                  <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                  @glowbeautylagos
+                </a>
+                <a href="https://wa.me/2348000000000" target="_blank" rel="noopener" class="social-link" aria-label="Message on WhatsApp">
+                  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                  WhatsApp
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="map-container reveal reveal-delay-2">
+            <!--
+              CONFIGURATION: Replace the src below with your Google Maps embed URL.
+              To get your embed URL: Google Maps → Search location → Share → Embed a map → Copy HTML
+              Paste only the src="..." value here.
+            -->
+            <div class="map-placeholder">
+              <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+              <p>
+                <strong style="display:block;color:var(--espresso);font-size:0.9rem;margin-bottom:4px;">Glow Beauty Salon</strong>
+                5 Admiralty Way, Lekki Phase 1, Lagos<br><br>
+                <a href="https://maps.google.com" target="_blank" rel="noopener">Open in Google Maps →</a>
+              </p>
+              <p style="font-size:0.72rem;margin-top:8px;color:var(--rose);font-weight:500;">Replace this with a Google Maps iframe embed</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FINAL CTA ──────────────────────────────────── -->
+    <section id="final-cta" aria-labelledby="fcta-heading">
+      <div class="final-cta-inner">
+        <span class="section-label" style="color:var(--rose-light);">Book Today</span>
+        <h2 id="fcta-heading" class="t-heading">Ready to Look<br><em style="font-style:italic;">Your Best?</em></h2>
+        <p class="t-subheading">Spaces fill fast - especially on weekends.</p>
+        <p class="t-body" style="max-width:420px;text-align:center;">Message us now on WhatsApp, tell us what you need, and we'll sort out a time that works for you. It takes less than a minute.</p>
+        <div class="final-ctas">
+          <a href="https://wa.me/2348000000000" target="_blank" rel="noopener" class="btn btn-wa btn-lg">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Book on WhatsApp
+          </a>
+          <a href="tel:+2348000000000" class="btn btn-call btn-lg" style="background:rgba(255,255,255,0.08);border-color:rgba(255,255,255,0.2);color:rgba(255,255,255,0.85);">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            Call Us Instead
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── FOOTER ─────────────────────────────────────── -->
+  <footer>
+    <p>
+      © 2025 Glow Beauty Salon · 5 Admiralty Way, Lekki Phase 1, Lagos ·
+      <a href="tel:+2348000000000">+234 800 000 0000</a> ·
+      <a href="https://wa.me/2348000000000" target="_blank" rel="noopener">WhatsApp</a> ·
+      <a href="https://instagram.com/glowbeautylagos" target="_blank" rel="noopener">Instagram</a>
+    </p>
+  </footer>
+
+  <!-- ── FLOATING WHATSAPP ──────────────────────────── -->
+  <div id="float-wa" aria-label="Open WhatsApp chat">
+    <div class="float-wa-bubble" id="wa-bubble">Book on WhatsApp 👋</div>
+    <a href="https://wa.me/2348000000000" target="_blank" rel="noopener" class="float-wa-btn" aria-label="Chat with us on WhatsApp">
+      <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+  </div>
+
+  <!-- ── STICKY MOBILE BAR ───────────────────────────── -->
+  <div id="mobile-bar" role="complementary" aria-label="Quick booking bar">
+    <a href="tel:+2348000000000" class="btn btn-call" style="flex:0 0 auto;min-width:0;" aria-label="Call us">
+      <svg class="icon" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+      Call
+    </a>
+    <a href="https://wa.me/2348000000000" target="_blank" rel="noopener" class="btn btn-wa" aria-label="Book on WhatsApp">
+      <svg class="icon" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Book on WhatsApp
+    </a>
+  </div>
+
+  <!-- ── JAVASCRIPT ─────────────────────────────────── -->
+  <script>
+    (function () {
+      'use strict';
+
+      // ── Header shadow on scroll
+      const header = document.getElementById('site-header');
+      const onScroll = () => {
+        header.classList.toggle('scrolled', window.scrollY > 20);
+      };
+      window.addEventListener('scroll', onScroll, { passive: true });
+
+      // ── Floating WhatsApp bubble reveal after 3s
+      const waBubble = document.getElementById('wa-bubble');
+      setTimeout(() => {
+        waBubble.classList.add('show');
+        setTimeout(() => waBubble.classList.remove('show'), 5000);
+      }, 3000);
+
+      // ── Scroll reveal
+      const revealEls = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach(e => {
+            if (e.isIntersecting) {
+              e.target.classList.add('in-view');
+              io.unobserve(e.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        revealEls.forEach(el => io.observe(el));
+      } else {
+        revealEls.forEach(el => el.classList.add('in-view'));
+      }
+
+      // ── Smooth scroll for anchor links
+      document.querySelectorAll('a[href^="#"]').forEach(a => {
+        a.addEventListener('click', e => {
+          const target = document.querySelector(a.getAttribute('href'));
+          if (target) {
+            e.preventDefault();
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+      });
+
+    })();
+  </script>
+
+</body>
+</html>

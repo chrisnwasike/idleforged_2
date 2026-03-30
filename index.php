@@ -37,19 +37,11 @@ require_once __DIR__ . '/includes/nav.php';
         <ul class="hero-bullets">
           <li>
             <span class="hero-bullet-check">✓</span>
-            <span>Live in <strong>2 business days</strong>. from your brief to a working page</span>
-          </li>
-          <li>
-            <span class="hero-bullet-check">✓</span>
             <span>One clear path: visitor arrives → reads your offer → taps WhatsApp</span>
           </li>
           <li>
             <span class="hero-bullet-check">✓</span>
             <span>Works with traffic you already have. Google, referrals, social, or ads</span>
-          </li>
-          <li>
-            <span class="hero-bullet-check">✓</span>
-            <span>You see a preview before we publish. changes handled same day</span>
           </li>
           <li>
             <span class="hero-bullet-check">✓</span>

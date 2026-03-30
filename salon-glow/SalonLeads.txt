@@ -1,0 +1,42 @@
+| Name                              | Phone         | Area            | Rating    | Notes        |
+| --------------------------------- | ------------- | --------------- | --------- | ------------ |
+| Reflex Salon                      | 0903 268 7235 | Akoka           | 4.9 (146) | Strong brand |
+| Finest Hiz & Herz                 | 0816 475 2226 | Alimosho        | 4.9 (166) | IG present   |
+| Studio Stylish (VI)               | 0813 254 3672 | Victoria Island | 4.2 (290) | High traffic |
+| Sarisignature Hair Salon          | 0806 666 0002 | VI              | 4.6 (166) | Premium area |
+| Beauty Box Spa                    | 0903 638 4295 | Ajao Estate     | 4.8 (169) | High volume  |
+| JMAX Beauty Salon                 | 0808 507 7963 | Ikeja           | 4.8 (126) | 24 hrs       |
+| TEJ Salon & Spa                   | 0906 371 8357 | Ikeja           | 4.6 (245) | Established  |
+| B's Natural Hair Salon            | 0907 999 9856 | Gbagada         | 4.8 (101) | Niche        |
+| Hayub Haircut Salon               | 0907 913 5337 | Yaba            | 4.9 (173) | High traffic |
+| Make Me Beauty Place              | 0707 109 5500 | Surulere        | 4.2 (612) |              |
+| Eldorado Salon & Spa              | 0814 221 1033 | Ogba            | 4.5 (129) |              |
+| KiQwins Experience                | 0904 955 9564 | Maryland        | 4.7 (50)  |              |
+| Jatto Salon Plus                  | 0802 342 8410 | Surulere        | 4.5 (200) |              |
+| Next Unisex Salon                 | 0809 699 9935 | Ikotun          | 4.7 (103) |              |
+| Experience Tolu Bobby             | 0802 815 8413 | Gbagada         | 4.7 (48)  |              |
+| HHC Hair Culture                  | 0913 448 8284 | Yaba            | 4.5 (74)  |              |
+| Kisses by KLS Natural             | 0901 122 8844 | Ogba            | 4.5 (73)  |              |
+| Kutie's Beauty Lounge             | 0812 441 6681 | Gbagada         | 4.5 (158) |              |
+| GrizzyWorld Salon                 | 0814 696 7295 | Kosofe          | 4.8 (25)  |              |
+| Ignite Beauty & Luxury            | 0814 547 6494 | Surulere        | 4.3 (24)  |              |
+| The Hair Center                   | 0813 818 3562 | Yaba            | 4.1 (95)  |              |
+| Next Barbing Salon                | 0803 329 4940 | Anthony         | 4.3 (171) |              |
+| CITILUXE Beauty Lounge            | 0704 507 5796 | Ajao            | 4.1 (28)  |              |
+| Ahyettee Beauty Salon             | 0808 070 0042 | Somolu          | N/A       |              |
+| Klinstouch Salon                  | 0706 517 4887 | Abule Ijesha    | 5.0 (14)  |              |
+| Yanga Boss Beaute                 | 0813 878 1870 | Yaba            | 5.0 (22)  |              |
+| PholasCut (Pixie Specialist)      | 0802 858 5290 | Ikeja           | 4.8 (98)  | Niche positioning  |
+| Fasha Lagos                       | 0913 500 2555 | Lekki Phase 1   | 4.8 (87)  | Premium area       |
+| 7oh6 Salon                        | 0812 581 8068 | Surulere        | 4.9 (158) | Strong traffic     |
+| Ujinni's Hair Clinique            | 0802 700 3528 | Ketu            | 4.5 (94)  |                    |
+| Brushes & Clippers                | 0802 325 4794 | Bariga          | 4.2 (72)  |                    |
+| Pamtos Unisex Salon               | 0909 551 3093 | Ikeja           | 4.8 (24)  | Small but clean    |
+| Tunmise Natural Hair Salon        | 0806 547 1986 | Surulere        | 4.0 (178) | High volume        |
+| MyBeautyHub                       | 0706 390 9235 | Ikeja           | 4.9 (499) | VERY strong signal |
+| Royalty's Hair Dressing           | 0802 307 1719 | Yaba            | N/A       | Low data           |
+| RHAYOOR Beauty Home               | 0901 615 1418 | Ejigbo          | 4.0 (4)   | Very small         |
+| Yellow Sisi Salon                 | 0818 222 2204 | Lekki           | 4.4 (240) | Strong volume      |
+| RARA Unisex Salon                 | 0802 286 1110 | Apapa           | 4.9 (41)  | IG present         |
+| Ashawo Beauty Salon               | 0812 319 6161 | Lawanson        | 3.5 (73)  | Weak rating        |
+| Brieannas Salon & Spa             | 0706 778 6186 | Yaba            | 4.1 (30)  |                    |
